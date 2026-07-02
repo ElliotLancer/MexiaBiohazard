@@ -1,10 +1,10 @@
 using UnityEngine;
 
-public class RemoveBackParts : MonoBehaviour
+public class RemoveBackParts : MonoBehaviour, IEnemyDeathHandler
 {
     [SerializeField] GameObject[] _backParts;
 
-    public void Remove()
+    public void OnDeath()
     {
         foreach(GameObject backPart in _backParts)
         {

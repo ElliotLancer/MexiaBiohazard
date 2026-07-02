@@ -1021,13 +1021,12 @@ GameObject:
   - component: {fileID: 1166655998469231533}
   - component: {fileID: 245904867320205943}
   - component: {fileID: 2293523473838262302}
-  - component: {fileID: 7532548792293515515}
-  - component: {fileID: 1675991194245565778}
+  - component: {fileID: 3833731912010993953}
   - component: {fileID: 3242232563359309834}
   - component: {fileID: 2302193595235359825}
-  - component: {fileID: 4702868568050951705}
   - component: {fileID: -94732516736289111}
   - component: {fileID: 4590661094025445890}
+  - component: {fileID: 4968290012426751476}
   m_Layer: 10
   m_Name: ZombieMan
   m_TagString: ZombieEnemy
@@ -1179,7 +1178,7 @@ MonoBehaviour:
   - {fileID: 6459312826807784033}
   - {fileID: 3238176406305524833}
   - {fileID: 3787728141191148348}
---- !u!114 &7532548792293515515
+--- !u!114 &3833731912010993953
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -1188,50 +1187,13 @@ MonoBehaviour:
   m_GameObject: {fileID: 2409026244894012855}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 85ac3c303c879c9468c5a9549e432c6f, type: 3}
+  m_Script: {fileID: 11500000, guid: da1117c200bfb844d92ccc95910739ea, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _remove: {fileID: 2293523473838262302}
-  _health: 70
-  _resetPose: {fileID: 4702868568050951705}
+  _maxHealth: 70
   _popupPrefab: {fileID: 4153618865414618206, guid: c92da80ec162c6c45a83cefe60a1eec7, type: 3}
-  _maxPopupRange: {x: 1.5, y: 3, z: 0}
   _sorting: {fileID: 4590661094025445890}
---- !u!114 &1675991194245565778
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2409026244894012855}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 317abcb16a0e33c489f4d52c4d7f20dd, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  _mainRigidbody: {fileID: 1166655998469231533}
-  _mainCollider: {fileID: 4167584747176071647}
-  _bodyPartRigidbody:
-  - {fileID: 8530743843445147766}
-  - {fileID: 7462255408410341979}
-  - {fileID: 4245238846856150608}
-  - {fileID: 3339471562420075899}
-  - {fileID: 1013349210857621792}
-  - {fileID: 4642459336897127468}
-  - {fileID: 7385465777391299311}
-  _bodyPartColliders:
-  - {fileID: 5589929073075472362}
-  - {fileID: 5700702233672713489}
-  - {fileID: 3964572376117638275}
-  - {fileID: 1386430813391223248}
-  - {fileID: 8561885106803270807}
-  - {fileID: 3405897531363322876}
-  - {fileID: 68650104254953171}
-  _scripts:
-  - {fileID: 245904867320205943}
-  - {fileID: 7532548792293515515}
-  _animator: {fileID: 3675282427141463999}
-  _enemyInteractZone: {fileID: 7729477742062019179}
+  _sortingLayerOrder: 2
 --- !u!114 &3242232563359309834
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1266,22 +1228,6 @@ MonoBehaviour:
   - {fileID: 384744051454409840}
   - {fileID: 4466856775111496080}
   - {fileID: 808162688651965544}
---- !u!114 &4702868568050951705
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2409026244894012855}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 48ef8a730910172469fcae7bfb44c59b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  _bodyParts:
-  - {fileID: 7544260976993827063}
-  - {fileID: 1114227248508695695}
-  - {fileID: 8746355241149410893}
 --- !u!114 &-94732516736289111
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1323,6 +1269,43 @@ SortingGroup:
   m_SortingLayer: 8
   m_SortingOrder: 2
   m_SortAtRoot: 0
+--- !u!114 &4968290012426751476
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2409026244894012855}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e1dadff3aaada44f946c5503c87abe6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _mainRb: {fileID: 1166655998469231533}
+  _mainCollider: {fileID: 4167584747176071647}
+  _bodyPartRigidbodies:
+  - {fileID: 8530743843445147766}
+  - {fileID: 7462255408410341979}
+  - {fileID: 4245238846856150608}
+  - {fileID: 3339471562420075899}
+  - {fileID: 1013349210857621792}
+  - {fileID: 4642459336897127468}
+  - {fileID: 7385465777391299311}
+  _bodyPartColliders:
+  - {fileID: 5589929073075472362}
+  - {fileID: 5700702233672713489}
+  - {fileID: 3964572376117638275}
+  - {fileID: 1386430813391223248}
+  - {fileID: 8561885106803270807}
+  - {fileID: 3405897531363322876}
+  - {fileID: 68650104254953171}
+  _scripts:
+  - {fileID: 245904867320205943}
+  - {fileID: 3833731912010993953}
+  - {fileID: 3964722162731006367}
+  _animator: {fileID: 3675282427141463999}
+  _enemyInteractZone: {fileID: 7729477742062019179}
+  _useTriggers: 1
 --- !u!1 &3238176406305524833
 GameObject:
   m_ObjectHideFlags: 0

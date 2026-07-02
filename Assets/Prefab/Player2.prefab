@@ -130,18 +130,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bc4879b13fd3190499f3038cf5268ffb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  firePoint: {fileID: 3753368413740191457}
-  shellPoint: {fileID: 1311091019826817591}
-  bulletPrefab: {fileID: 7265464144095547552, guid: a26cd34a7cd12a94ab438cabd3c525c3, type: 3}
-  shellPrefab: {fileID: 660559034760368695, guid: a29e76010f1417d4ba8d1be03310442f, type: 3}
+  _firePoint: {fileID: 3753368413740191457}
+  _shellPoint: {fileID: 1311091019826817591}
+  _bulletPrefab: {fileID: 7265464144095547552, guid: a26cd34a7cd12a94ab438cabd3c525c3, type: 3}
+  _shellPrefab: {fileID: 660559034760368695, guid: a29e76010f1417d4ba8d1be03310442f, type: 3}
   _fireRate: 0.26
   _shellForce: 14
+  _torque: 120
   _currentAmmo: 10
   _reserveAmmo: 30
   _magazineSize: 20
   _reloadTime: 3
   _shootAnimationName: PistolShoot
-  _idleAnimationName: 
   _sortingLayerNumber: 2
   _sorting: {fileID: 8413534303607732705}
   _interact: {fileID: 5087183476635875773}
@@ -149,7 +149,6 @@ MonoBehaviour:
   _audio: {fileID: 6426541539692109261}
   _shootSound: {fileID: 8300000, guid: b6ffa15919ca24145b4c9520ac25dd9f, type: 3}
   _animator: {fileID: 3939080774587794317}
-  torque: 120
 --- !u!114 &6354719146243811499
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1003,18 +1002,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bc4879b13fd3190499f3038cf5268ffb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  firePoint: {fileID: 3242055101133571007}
-  shellPoint: {fileID: 8622664087357369532}
-  bulletPrefab: {fileID: 9104916965378601876, guid: f4c916d90497bb846891da39e7e428c9, type: 3}
-  shellPrefab: {fileID: 242847426150022844, guid: 9f117890ea208084198e86ddd2fe6fc6, type: 3}
+  _firePoint: {fileID: 3242055101133571007}
+  _shellPoint: {fileID: 8622664087357369532}
+  _bulletPrefab: {fileID: 9104916965378601876, guid: f4c916d90497bb846891da39e7e428c9, type: 3}
+  _shellPrefab: {fileID: 242847426150022844, guid: 9f117890ea208084198e86ddd2fe6fc6, type: 3}
   _fireRate: 0.15
   _shellForce: 14
+  _torque: 120
   _currentAmmo: 10
   _reserveAmmo: 20
   _magazineSize: 20
   _reloadTime: 3
   _shootAnimationName: RifleShoot
-  _idleAnimationName: 
   _sortingLayerNumber: 1
   _sorting: {fileID: 4923877661082489687}
   _interact: {fileID: 5087183476635875773}
@@ -1022,7 +1021,6 @@ MonoBehaviour:
   _audio: {fileID: 2896023643170152930}
   _shootSound: {fileID: 8300000, guid: 272c8a4d02c1ab944ac2d156d29aec18, type: 3}
   _animator: {fileID: 457877379062852283}
-  torque: 110
 --- !u!95 &457877379062852283
 Animator:
   serializedVersion: 7
@@ -3222,18 +3220,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bc4879b13fd3190499f3038cf5268ffb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  firePoint: {fileID: 8694992494026960556}
-  shellPoint: {fileID: 4109066423110422758}
-  bulletPrefab: {fileID: 3232305573036547738, guid: 01e3860ca23373140bdadbdb6d48ed17, type: 3}
-  shellPrefab: {fileID: 2659240741125757053, guid: 06e69ba9e0638bd408203f4796c226b2, type: 3}
+  _firePoint: {fileID: 8694992494026960556}
+  _shellPoint: {fileID: 4109066423110422758}
+  _bulletPrefab: {fileID: 3232305573036547738, guid: 01e3860ca23373140bdadbdb6d48ed17, type: 3}
+  _shellPrefab: {fileID: 2659240741125757053, guid: 06e69ba9e0638bd408203f4796c226b2, type: 3}
   _fireRate: 0.6
   _shellForce: 14
+  _torque: 120
   _currentAmmo: 5
   _reserveAmmo: 10
   _magazineSize: 10
   _reloadTime: 3.7
   _shootAnimationName: ShotgunShoot
-  _idleAnimationName: 
   _sortingLayerNumber: 1
   _sorting: {fileID: 3853833818830743225}
   _interact: {fileID: 5087183476635875773}
@@ -3241,7 +3239,6 @@ MonoBehaviour:
   _audio: {fileID: 2084615019136974110}
   _shootSound: {fileID: 8300000, guid: a9b7b933d9bcc884693148541c76abf4, type: 3}
   _animator: {fileID: 8677294500237911744}
-  torque: 12
 --- !u!95 &8677294500237911744
 Animator:
   serializedVersion: 7
@@ -3890,9 +3887,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _maxHp: 100
   _hp: 100
-  _swapArm: {fileID: 8089334314870474479}
-  flash: {fileID: 8578818313608912715}
   _isAlive: 0
+  _swapArm: {fileID: 8089334314870474479}
+  _playerFlash: {fileID: 8578818313608912715}
 --- !u!114 &4253006333330578817
 MonoBehaviour:
   m_ObjectHideFlags: 0

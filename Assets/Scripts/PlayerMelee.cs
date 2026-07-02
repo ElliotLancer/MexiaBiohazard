@@ -43,11 +43,7 @@ public class PlayerMelee : MonoBehaviour
             {
                 enemyHealth.TakeDamage(_damage);
             }
-            ZombieEnemyHealth zombieHealth = enemy.GetComponent<ZombieEnemyHealth>();
-            if(zombieHealth != null)
-            {
-                zombieHealth.takeDamage(_damage);
-            }
+
             EnemyProjectile projectile = enemy.GetComponent<EnemyProjectile>();
             if(projectile != null)
             {

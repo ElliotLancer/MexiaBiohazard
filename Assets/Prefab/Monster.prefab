@@ -264,7 +264,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0}
-  m_ConnectedAnchor: {x: -0.065999985, y: 0.946}
+  m_ConnectedAnchor: {x: -0.06600189, y: 0.946}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -407,7 +407,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0}
-  m_ConnectedAnchor: {x: -0.055000305, y: -0.645}
+  m_ConnectedAnchor: {x: -0.055000305, y: -0.6450001}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -907,7 +907,7 @@ GameObject:
   - component: {fileID: 2004030163202409168}
   m_Layer: 10
   m_Name: cart
-  m_TagString: Untagged
+  m_TagString: IgnoreBullet
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1245,9 +1245,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: da1117c200bfb844d92ccc95910739ea, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _health: 160
+  _maxHealth: 70
   _popupPrefab: {fileID: 4153618865414618206, guid: c92da80ec162c6c45a83cefe60a1eec7, type: 3}
   _sorting: {fileID: 8450452971208389236}
+  _sortingLayerOrder: 1
 --- !u!114 &7196735044234569889
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1298,18 +1299,23 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4e1dadff3aaada44f946c5503c87abe6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _parts:
+  _mainRb: {fileID: 3124557505941382344}
+  _mainCollider: {fileID: 8694590925379433132}
+  _bodyPartRigidbodies:
   - {fileID: 5357539749705165871}
   - {fileID: 1117538088369316284}
-  - {fileID: 3945222857830038887}
   - {fileID: 6992221943537807651}
+  - {fileID: 3945222857830038887}
+  - {fileID: 3945222857830038887}
+  _bodyPartColliders:
+  - {fileID: 8183958858002764850}
+  - {fileID: 7805826193060390055}
+  - {fileID: 8519886170462485512}
+  - {fileID: 2420860845424721805}
   _scripts:
   - {fileID: 7196735044234569889}
   - {fileID: 8702919990544213613}
   - {fileID: 4089887835940068453}
-  _partColliders: []
-  _mainRb: {fileID: 3124557505941382344}
-  _mainCollider: {fileID: 8694590925379433132}
   _animator: {fileID: 2829697137114136372}
   _enemyInteractZone: {fileID: 6246375232212122430}
 --- !u!114 &4733389612790486172

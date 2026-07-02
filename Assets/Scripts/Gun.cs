@@ -4,36 +4,35 @@ using System.Runtime.CompilerServices;
 using UnityEngine.Rendering;
 public class Gun : MonoBehaviour
 {
-    [SerializeField] private Transform firePoint;
-    [SerializeField] private Transform shellPoint;
+    [SerializeField] private Transform _firePoint;
+    [SerializeField] private Transform _shellPoint;
 
-    [SerializeField] private GameObject bulletPrefab;
-    [SerializeField] private GameObject shellPrefab;
+    [SerializeField] private GameObject _bulletPrefab;
+    [SerializeField] private GameObject _shellPrefab;
 
     [SerializeField] private float _fireRate = 0.15f;
     [SerializeField] private float _shellForce = 14f;
+    [SerializeField] private float _torque = 120f;
 
-    [SerializeField] private int _currentAmmo = 10;
-    [SerializeField] private int _reserveAmmo = 30;
-    [SerializeField] private int _magazineSize = 20;
+    [SerializeField] private int _currentAmmo;
+    [SerializeField] private int _reserveAmmo;
+    [SerializeField] private int _magazineSize;
     [SerializeField] private float _reloadTime;
     [SerializeField] private string _shootAnimationName;
-    [SerializeField] private string _idleAnimationName;
     [SerializeField] private int _sortingLayerNumber;
     [SerializeField] private SortingGroup _sorting;
     [SerializeField] private PlayerInteract _interact;
     [SerializeField] private Weapon _weapon;
     [SerializeField] private AudioSource _audio;
     [SerializeField] private AudioClip _shootSound;
+    [SerializeField] Animator _animator;
 
     private IShootPattern _shootPattern;
     private bool _canShoot = true;
     private Coroutine _reloadRoutine;
-    public Animator _animator;
     public int ReserveAmmo => _reserveAmmo;
     public int CurrentAmmo => _currentAmmo;
-    public int MaxAmmo => _magazineSize;
-    public float torque = 120f;
+
     public bool isReloading { get; private set; }
     public Weapon CurrentWeaponType => _weapon;
 
@@ -85,24 +84,24 @@ public class Gun : MonoBehaviour
             Debug.Log("There is no IShootPattern on the gun");
             return;
         }
-        _shootPattern.Shoot(firePoint, bulletPrefab);
+        _shootPattern.Shoot(_firePoint, _bulletPrefab);
         _animator.Play(_shootAnimationName, 0, 0f);
     }
 
     private void SpawnShell()
     {
-        if (shellPrefab == null || shellPoint == null)
+        if (_shellPrefab == null || _shellPoint == null)
             return;
 
-        GameObject shell = Instantiate(shellPrefab, shellPoint.position, shellPoint.rotation);
+        GameObject shell = Instantiate(_shellPrefab, _shellPoint.position, _shellPoint.rotation);
 
         Rigidbody2D shellRb = shell.GetComponent<Rigidbody2D>();
 
         if (shellRb != null)
         {
-            Vector2 shellDir = shellPoint.up + (Vector3)(-firePoint.right * 0.5f);
+            Vector2 shellDir = _shellPoint.up + (Vector3)(-_firePoint.right * 0.5f);
             shellRb.AddForce(shellDir.normalized * _shellForce, ForceMode2D.Impulse);
-            shellRb.AddTorque(torque);
+            shellRb.AddTorque(_torque);
         }
     }
     private void UpdateAmmo()
@@ -157,7 +156,6 @@ public class Gun : MonoBehaviour
     }
     public void SetAnimationToIdle()
     {
-        _animator.Play(_idleAnimationName, 0, 0f);
         _animator.Update(0f);
     }
     public void ChangeWeaponSortingLayer()

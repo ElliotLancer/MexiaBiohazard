@@ -427,7 +427,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0}
-  m_ConnectedAnchor: {x: 0.16048332, y: 0.19441216}
+  m_ConnectedAnchor: {x: 0.16048308, y: 0.19441217}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -616,7 +616,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0}
-  m_ConnectedAnchor: {x: -0.03901574, y: 0.26002562}
+  m_ConnectedAnchor: {x: -0.039016336, y: 0.26002565}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -805,7 +805,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0}
-  m_ConnectedAnchor: {x: -0.22365625, y: 0.008665593}
+  m_ConnectedAnchor: {x: -0.22365591, y: 0.008665569}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -858,14 +858,13 @@ GameObject:
   - component: {fileID: 4171271302078674126}
   - component: {fileID: 4829418345031107560}
   - component: {fileID: 2070735818466227292}
-  - component: {fileID: 2081383141653288007}
-  - component: {fileID: 8513158181255754574}
   - component: {fileID: 6226283101117877464}
   - component: {fileID: 5895329002201828553}
   - component: {fileID: 3866472483567301276}
-  - component: {fileID: 6235493046816006143}
   - component: {fileID: 6988799981968389919}
   - component: {fileID: 2869007529131940680}
+  - component: {fileID: 1425441771192732113}
+  - component: {fileID: 1926831114542837794}
   m_Layer: 0
   m_Name: ZombieWasp
   m_TagString: ZombieEnemy
@@ -902,9 +901,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 04e4e6b0e5b3fb746b5e30a50efa5389, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _speed: 2
+  _speed: 2.5
   _stopDistance: 7
-  _detectDistance: 10
+  _detectDistance: 12
   _prefab: {fileID: 2799139497254142418, guid: 4c6d1d660a2ce5149be63f28d3148e39, type: 3}
   _firePoint: {fileID: 7506914691321194454}
   _fireRate: 2
@@ -985,56 +984,6 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.701638, y: 1.5042818}
   m_EdgeRadius: 0
---- !u!114 &2081383141653288007
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7987068908061088968}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 317abcb16a0e33c489f4d52c4d7f20dd, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  _mainRigidbody: {fileID: 4829418345031107560}
-  _mainCollider: {fileID: 2070735818466227292}
-  _bodyPartRigidbody:
-  - {fileID: 4353561558302679693}
-  - {fileID: 1931810369563290968}
-  - {fileID: 4294429327775096798}
-  - {fileID: 6678907347276847606}
-  - {fileID: 6529049114475519794}
-  _bodyPartColliders:
-  - {fileID: 1878144658661788931}
-  - {fileID: 5415872168462620861}
-  - {fileID: 1861870862454394788}
-  - {fileID: 4444594656743477213}
-  - {fileID: 1399981146575263622}
-  _scripts:
-  - {fileID: 8513158181255754574}
-  - {fileID: 4171271302078674126}
-  - {fileID: 4171271302078674126}
-  _animator: {fileID: 6226283101117877464}
-  _enemyInteractZone: {fileID: 1059221477771890439}
---- !u!114 &8513158181255754574
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7987068908061088968}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 85ac3c303c879c9468c5a9549e432c6f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  _remove: {fileID: 0}
-  _health: 70
-  _resetPose: {fileID: 6235493046816006143}
-  _popupPrefab: {fileID: 4153618865414618206, guid: c92da80ec162c6c45a83cefe60a1eec7, type: 3}
-  _maxPopupRange: {x: 1, y: 1.5, z: 0}
-  _sorting: {fileID: 6988799981968389919}
 --- !u!95 &6226283101117877464
 Animator:
   serializedVersion: 7
@@ -1089,21 +1038,6 @@ MonoBehaviour:
   - {fileID: 3421150053891548221}
   - {fileID: 6752462605550324026}
   - {fileID: 4263838140376003126}
---- !u!114 &6235493046816006143
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7987068908061088968}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 48ef8a730910172469fcae7bfb44c59b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  _bodyParts:
-  - {fileID: 4854128760362764835}
-  - {fileID: 8761149494457739848}
 --- !u!210 &6988799981968389919
 SortingGroup:
   m_ObjectHideFlags: 0
@@ -1145,6 +1079,53 @@ MonoBehaviour:
   _coinMax: 4
   _dollarMax: 2
   _dollarMin: 0
+--- !u!114 &1425441771192732113
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7987068908061088968}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: da1117c200bfb844d92ccc95910739ea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _maxHealth: 50
+  _popupPrefab: {fileID: 4153618865414618206, guid: c92da80ec162c6c45a83cefe60a1eec7, type: 3}
+  _sorting: {fileID: 6988799981968389919}
+  _sortingLayerOrder: 3
+--- !u!114 &1926831114542837794
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7987068908061088968}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e1dadff3aaada44f946c5503c87abe6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _mainRb: {fileID: 4829418345031107560}
+  _mainCollider: {fileID: 2070735818466227292}
+  _bodyPartRigidbodies:
+  - {fileID: 4353561558302679693}
+  - {fileID: 1931810369563290968}
+  - {fileID: 4294429327775096798}
+  - {fileID: 6678907347276847606}
+  - {fileID: 6529049114475519794}
+  _bodyPartColliders:
+  - {fileID: 1878144658661788931}
+  - {fileID: 5415872168462620861}
+  - {fileID: 1861870862454394788}
+  - {fileID: 4444594656743477213}
+  - {fileID: 1399981146575263622}
+  _scripts:
+  - {fileID: 4171271302078674126}
+  - {fileID: 1425441771192732113}
+  _animator: {fileID: 6226283101117877464}
+  _enemyInteractZone: {fileID: 1059221477771890439}
 --- !u!1 &8067115992854147616
 GameObject:
   m_ObjectHideFlags: 0
@@ -1324,7 +1305,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0}
-  m_ConnectedAnchor: {x: 0.0068347026, y: -0.2570767}
+  m_ConnectedAnchor: {x: 0.00683387, y: -0.25707665}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:

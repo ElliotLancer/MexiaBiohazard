@@ -6,13 +6,14 @@ public class ZombieWaspMovement : MonoBehaviour, IEnemyDeathHandler
     [SerializeField] private float _speed = 2;
     [SerializeField] private float _stopDistance = 1f;
     [SerializeField] private float _detectDistance = 10f;
-    [SerializeField] private GameObject _prefab;
+    [SerializeField] private GameObject _projectilePrefab;
     [SerializeField] private Transform _firePoint;
     [SerializeField] private float _fireRate = 2f;
     [SerializeField] private Animator _animator;
     [SerializeField] private Transform _targetPoint;
     [SerializeField] private PlayerHealth _playerHealth;
     [SerializeField] private bool _canMove = true;
+
     private bool _isOnRight;
     private HingeFlip _hinge;
     private bool _canShoot = true;
@@ -28,7 +29,7 @@ public class ZombieWaspMovement : MonoBehaviour, IEnemyDeathHandler
     {
         _shootRoutine = StartCoroutine(Shoot());
         _isOnRight = false;
-        yield return new WaitForSeconds(0.1f);
+        yield return null;
         _canFlip = true;
     }
     private void Update()
@@ -48,13 +49,16 @@ public class ZombieWaspMovement : MonoBehaviour, IEnemyDeathHandler
             Stop();
             return;
         }
+
         float distance = Vector2.Distance(transform.position, _targetPoint.position);
+
         if (distance > _detectDistance)
         {
             Stop();
             _canShoot = false;
             return;
         }
+
         if (distance > _stopDistance && _playerHealth.IsAlive)
         {
             Vector2 direction = (_targetPoint.position - transform.position).normalized;
@@ -82,14 +86,13 @@ public class ZombieWaspMovement : MonoBehaviour, IEnemyDeathHandler
         {
             if (_targetPoint != null && _canMove && _canShoot)
             {
-                GameObject projectileObject = Instantiate(_prefab, _firePoint.position, Quaternion.identity);
+                GameObject projectileObject = Instantiate(_projectilePrefab, _firePoint.position, Quaternion.identity);
 
                 EnemyProjectile projectile = projectileObject.GetComponent<EnemyProjectile>();
 
                 if (projectile != null)
                 {
                     Vector2 dir = (_targetPoint.position - _firePoint.position).normalized;
-                    Debug.DrawRay(_firePoint.position, dir * 5f, Color.red, 1f);
                     projectile.Shoot(dir);
                 }
             }
@@ -101,10 +104,6 @@ public class ZombieWaspMovement : MonoBehaviour, IEnemyDeathHandler
     {
         if (_shootRoutine != null)
             StopCoroutine(_shootRoutine);
-    }
-    public void SetTargetPoint(Transform target)
-    {
-        _targetPoint = target;
     }
 }
 

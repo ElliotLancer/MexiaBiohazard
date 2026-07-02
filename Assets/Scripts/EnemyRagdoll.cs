@@ -1,43 +1,59 @@
+using System;
 using UnityEngine;
 
 public class EnemyRagdoll : MonoBehaviour
 {
-    [SerializeField] private Rigidbody2D[] _parts;
-    [SerializeField] private MonoBehaviour[] _scripts;
     [SerializeField] private Rigidbody2D _mainRb;
     [SerializeField] private Collider2D _mainCollider;
+
+    [SerializeField] private Rigidbody2D[] _bodyPartRigidbodies;
+    [SerializeField] private Collider2D[] _bodyPartColliders;
+    [SerializeField] private MonoBehaviour[] _scripts;
     [SerializeField] private Animator _animator;
     [SerializeField] private Collider2D _enemyInteractZone;
-    private void Awake()
+    private void Start()
     {
         DisableRagdoll();
     }
     public void EnableRagdoll()
     {
+        _mainRb.simulated = false;
+        _mainCollider.enabled = false;
         _animator.enabled = false;
         _enemyInteractZone.enabled = true;
+
+        foreach (Rigidbody2D rb in _bodyPartRigidbodies)
+        {
+            rb.bodyType = RigidbodyType2D.Dynamic;
+            rb.simulated = true;
+        }
+
         foreach (MonoBehaviour script in _scripts)
         {
             script.enabled = false;
         }
-        foreach (Rigidbody2D rb in _parts)
+
+        foreach (Collider2D collider in _bodyPartColliders)
         {
-            rb.simulated = true;
-            rb.bodyType = RigidbodyType2D.Dynamic;
-        }
-        _mainCollider.enabled = false;
-        _mainRb.simulated = false;
+            collider.isTrigger = false;
+        } 
     }
-    public void DisableRagdoll()
+    private void DisableRagdoll()
     {
         _mainRb.simulated = true;
         _mainCollider.enabled = true;
+        _animator.enabled = true;
         _enemyInteractZone.enabled = false;
-        foreach (Rigidbody2D rb in _parts)
+
+        foreach (Rigidbody2D rb in _bodyPartRigidbodies)
         {
             rb.bodyType = RigidbodyType2D.Kinematic;
-            rb.simulated = false;
+            rb.simulated = true;
+        }
+
+        foreach (Collider2D collider in _bodyPartColliders)
+        {
+            collider.isTrigger = true;
         }
     }
-   
 }

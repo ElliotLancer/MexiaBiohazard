@@ -28,16 +28,14 @@ public class Bullet : MonoBehaviour
     {
         if (IgnoreCollisionWith(other))
             return;
-        if (other.CompareTag("Enemy"))
+
+        EnemyHealth enemyHealth = other.GetComponent<EnemyHealth>();
+
+        if (enemyHealth != null)
         {
-            EnemyHealth enemy = other.GetComponent<EnemyHealth>();
-            enemy.TakeDamage(_damage);
+            enemyHealth.TakeDamage(_damage);
         }
-        if (other.CompareTag("ZombieEnemy"))
-        {
-            ZombieEnemyHealth zombie = other.GetComponent<ZombieEnemyHealth>();
-            zombie.takeDamage(_damage);
-        }
+
         Destroy(gameObject);
     }
     private bool IgnoreCollisionWith(Collider2D other)

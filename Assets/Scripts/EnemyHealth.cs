@@ -6,6 +6,9 @@ public class EnemyHealth : MonoBehaviour
     [SerializeField] private int _maxHealth = 70;
     [SerializeField] private DamagePopup _popupPrefab;
     [SerializeField] private SortingGroup _sorting;
+    [SerializeField] private int _sortingLayerOrder;
+
+    private IEnemyDeathHandler[] _deathHandlers;
 
     private EnemyRagdoll _enemyRagdoll;
     private int _health;
@@ -13,6 +16,7 @@ public class EnemyHealth : MonoBehaviour
     private void Awake()
     {
         _enemyRagdoll = GetComponent<EnemyRagdoll>();
+        _deathHandlers = GetComponents<IEnemyDeathHandler>();
         _health = _maxHealth;
     }
     public void TakeDamage(int damage)
@@ -31,11 +35,14 @@ public class EnemyHealth : MonoBehaviour
     {
         if (_isDead)
             return;
-
+        foreach (var deathHandler in _deathHandlers)
+        {
+            deathHandler.OnDeath();
+        }
         _enemyRagdoll.EnableRagdoll();
         int deadEnemyLayer = LayerMask.NameToLayer("DeadEnemy");
         _sorting.sortingLayerName = "DeadEnemy";
-        _sorting.sortingOrder = 1;
+        _sorting.sortingOrder = _sortingLayerOrder;
         SetLayerRecursively(gameObject, deadEnemyLayer);
     }
     private void SetLayerRecursively(GameObject obj, int layer)
