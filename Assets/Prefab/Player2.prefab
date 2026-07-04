@@ -142,11 +142,11 @@ MonoBehaviour:
   _magazineSize: 20
   _reloadTime: 3
   _shootAnimationName: PistolShoot
+  _idleAnimationName: 
   _sortingLayerNumber: 2
   _sorting: {fileID: 8413534303607732705}
   _interact: {fileID: 5087183476635875773}
   _weapon: {fileID: 9038965672828575062}
-  _audio: {fileID: 6426541539692109261}
   _shootSound: {fileID: 8300000, guid: b6ffa15919ca24145b4c9520ac25dd9f, type: 3}
   _animator: {fileID: 3939080774587794317}
 --- !u!114 &6354719146243811499
@@ -1014,11 +1014,11 @@ MonoBehaviour:
   _magazineSize: 20
   _reloadTime: 3
   _shootAnimationName: RifleShoot
+  _idleAnimationName: Idle
   _sortingLayerNumber: 1
   _sorting: {fileID: 4923877661082489687}
   _interact: {fileID: 5087183476635875773}
   _weapon: {fileID: 8921621865090426273}
-  _audio: {fileID: 2896023643170152930}
   _shootSound: {fileID: 8300000, guid: 272c8a4d02c1ab944ac2d156d29aec18, type: 3}
   _animator: {fileID: 457877379062852283}
 --- !u!95 &457877379062852283
@@ -3232,11 +3232,11 @@ MonoBehaviour:
   _magazineSize: 10
   _reloadTime: 3.7
   _shootAnimationName: ShotgunShoot
+  _idleAnimationName: 
   _sortingLayerNumber: 1
   _sorting: {fileID: 3853833818830743225}
   _interact: {fileID: 5087183476635875773}
   _weapon: {fileID: 8610259859322796913}
-  _audio: {fileID: 2084615019136974110}
   _shootSound: {fileID: 8300000, guid: a9b7b933d9bcc884693148541c76abf4, type: 3}
   _animator: {fileID: 8677294500237911744}
 --- !u!95 &8677294500237911744

@@ -2827,38 +2827,6 @@ PrefabInstance:
       propertyPath: _cam
       value: 
       objectReference: {fileID: 882099612}
-    - target: {fileID: 2284683457412985506, guid: 6a9be78797d23694881c80d98c3bd911, type: 3}
-      propertyPath: _firePoint
-      value: 
-      objectReference: {fileID: 7348309202987422922}
-    - target: {fileID: 2284683457412985506, guid: 6a9be78797d23694881c80d98c3bd911, type: 3}
-      propertyPath: _shellPoint
-      value: 
-      objectReference: {fileID: 7348309202987422921}
-    - target: {fileID: 2284683457412985506, guid: 6a9be78797d23694881c80d98c3bd911, type: 3}
-      propertyPath: _shellPrefab
-      value: 
-      objectReference: {fileID: 660559034760368695, guid: a29e76010f1417d4ba8d1be03310442f, type: 3}
-    - target: {fileID: 2284683457412985506, guid: 6a9be78797d23694881c80d98c3bd911, type: 3}
-      propertyPath: _bulletPrefab
-      value: 
-      objectReference: {fileID: 7265464144095547552, guid: a26cd34a7cd12a94ab438cabd3c525c3, type: 3}
-    - target: {fileID: 2585008762446997822, guid: 6a9be78797d23694881c80d98c3bd911, type: 3}
-      propertyPath: _firePoint
-      value: 
-      objectReference: {fileID: 7348309202987422924}
-    - target: {fileID: 2585008762446997822, guid: 6a9be78797d23694881c80d98c3bd911, type: 3}
-      propertyPath: _shellPoint
-      value: 
-      objectReference: {fileID: 7348309202987422923}
-    - target: {fileID: 2585008762446997822, guid: 6a9be78797d23694881c80d98c3bd911, type: 3}
-      propertyPath: _shellPrefab
-      value: 
-      objectReference: {fileID: 2659240741125757053, guid: 06e69ba9e0638bd408203f4796c226b2, type: 3}
-    - target: {fileID: 2585008762446997822, guid: 6a9be78797d23694881c80d98c3bd911, type: 3}
-      propertyPath: _bulletPrefab
-      value: 
-      objectReference: {fileID: 3232305573036547738, guid: 01e3860ca23373140bdadbdb6d48ed17, type: 3}
     - target: {fileID: 3424113706114913977, guid: 6a9be78797d23694881c80d98c3bd911, type: 3}
       propertyPath: _rect
       value: 
@@ -2920,21 +2888,9 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5047441416551644153, guid: 6a9be78797d23694881c80d98c3bd911, type: 3}
-      propertyPath: _firePoint
-      value: 
-      objectReference: {fileID: 7348309202987422925}
-    - target: {fileID: 5047441416551644153, guid: 6a9be78797d23694881c80d98c3bd911, type: 3}
-      propertyPath: _shellPoint
-      value: 
-      objectReference: {fileID: 7348309202987422920}
-    - target: {fileID: 5047441416551644153, guid: 6a9be78797d23694881c80d98c3bd911, type: 3}
-      propertyPath: _shellPrefab
-      value: 
-      objectReference: {fileID: 242847426150022844, guid: 9f117890ea208084198e86ddd2fe6fc6, type: 3}
-    - target: {fileID: 5047441416551644153, guid: 6a9be78797d23694881c80d98c3bd911, type: 3}
-      propertyPath: _bulletPrefab
-      value: 
-      objectReference: {fileID: 9104916965378601876, guid: f4c916d90497bb846891da39e7e428c9, type: 3}
+      propertyPath: _idleAnimationName
+      value: Idle
+      objectReference: {fileID: 0}
     - target: {fileID: 7276793485432516575, guid: 6a9be78797d23694881c80d98c3bd911, type: 3}
       propertyPath: m_Name
       value: Player2
@@ -2944,36 +2900,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 6a9be78797d23694881c80d98c3bd911, type: 3}
---- !u!4 &7348309202987422920 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 8622664087357369532, guid: 6a9be78797d23694881c80d98c3bd911, type: 3}
-  m_PrefabInstance: {fileID: 7348309202987422919}
-  m_PrefabAsset: {fileID: 0}
---- !u!4 &7348309202987422921 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 1311091019826817591, guid: 6a9be78797d23694881c80d98c3bd911, type: 3}
-  m_PrefabInstance: {fileID: 7348309202987422919}
-  m_PrefabAsset: {fileID: 0}
---- !u!4 &7348309202987422922 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 3753368413740191457, guid: 6a9be78797d23694881c80d98c3bd911, type: 3}
-  m_PrefabInstance: {fileID: 7348309202987422919}
-  m_PrefabAsset: {fileID: 0}
---- !u!4 &7348309202987422923 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 4109066423110422758, guid: 6a9be78797d23694881c80d98c3bd911, type: 3}
-  m_PrefabInstance: {fileID: 7348309202987422919}
-  m_PrefabAsset: {fileID: 0}
---- !u!4 &7348309202987422924 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 8694992494026960556, guid: 6a9be78797d23694881c80d98c3bd911, type: 3}
-  m_PrefabInstance: {fileID: 7348309202987422919}
-  m_PrefabAsset: {fileID: 0}
---- !u!4 &7348309202987422925 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 3242055101133571007, guid: 6a9be78797d23694881c80d98c3bd911, type: 3}
-  m_PrefabInstance: {fileID: 7348309202987422919}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

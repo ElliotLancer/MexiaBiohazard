@@ -4,9 +4,10 @@ public class AmmoBox : MonoBehaviour
 {
     [SerializeField] private int _minAmmoAmount;
     [SerializeField] private int _maxAmmoAmount;
-    private int _ammoAmount;
     [SerializeField] private AmmoType _ammoType;
     [SerializeField] private AudioClip _audioClip;
+
+    private int _ammoAmount;
     private void Start()
     {
         int finalAmount = Random.Range(_minAmmoAmount, _maxAmmoAmount);

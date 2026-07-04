@@ -1,7 +1,8 @@
-using UnityEngine;
 using System.Collections;
-using System.Runtime.CompilerServices;
+using UnityEngine;
 using UnityEngine.Rendering;
+
+[RequireComponent(typeof(AudioSource))]
 public class Gun : MonoBehaviour
 {
     [SerializeField] private Transform _firePoint;
@@ -18,15 +19,18 @@ public class Gun : MonoBehaviour
     [SerializeField] private int _reserveAmmo;
     [SerializeField] private int _magazineSize;
     [SerializeField] private float _reloadTime;
+
     [SerializeField] private string _shootAnimationName;
+    [SerializeField] private string _idleAnimationName;
+
     [SerializeField] private int _sortingLayerNumber;
     [SerializeField] private SortingGroup _sorting;
     [SerializeField] private PlayerInteract _interact;
     [SerializeField] private Weapon _weapon;
-    [SerializeField] private AudioSource _audio;
     [SerializeField] private AudioClip _shootSound;
     [SerializeField] Animator _animator;
 
+    private AudioSource _audio;
     private IShootPattern _shootPattern;
     private bool _canShoot = true;
     private Coroutine _reloadRoutine;
@@ -44,39 +48,36 @@ public class Gun : MonoBehaviour
     private void Awake()
     {
         _shootPattern = GetComponent<IShootPattern>();
+        _audio = GetComponent<AudioSource>();
     }
     private void Update()
     {
-        if (_canShoot)
+        if (_canShoot && Input.GetMouseButton(0))
         {
-            if (Input.GetMouseButton(0))
-            {
-                Shoot();
-            }
+            Shoot();
         }
-        if (Input.GetKeyDown(KeyCode.R))
+
+        if (Input.GetKeyDown(KeyCode.R) && _currentAmmo < _magazineSize && _reserveAmmo > 0)
         {
-            if (_currentAmmo < _magazineSize && _reserveAmmo > 0)
-            {
-                Reload();
-            }
+            Reload();
         }
     }
-
     private void Shoot()
     {
         if (Time.time < lastShootTime + _fireRate)
             return;
         if (_currentAmmo <= 0)
             return;
+
         lastShootTime = Time.time;
         _currentAmmo--;
+
         _audio.PlayOneShot(_shootSound);
+
         ShootBullet();
         _interact.CancelPutInBag();
         
     }
-
     private void ShootBullet()
     {
         if(_shootPattern == null)
@@ -87,7 +88,6 @@ public class Gun : MonoBehaviour
         _shootPattern.Shoot(_firePoint, _bulletPrefab);
         _animator.Play(_shootAnimationName, 0, 0f);
     }
-
     private void SpawnShell()
     {
         if (_shellPrefab == null || _shellPoint == null)
@@ -99,7 +99,7 @@ public class Gun : MonoBehaviour
 
         if (shellRb != null)
         {
-            Vector2 shellDir = _shellPoint.up + (Vector3)(-_firePoint.right * 0.5f);
+            Vector2 shellDir = _shellPoint.up + -_firePoint.right * 0.5f;
             shellRb.AddForce(shellDir.normalized * _shellForce, ForceMode2D.Impulse);
             shellRb.AddTorque(_torque);
         }
@@ -156,6 +156,7 @@ public class Gun : MonoBehaviour
     }
     public void SetAnimationToIdle()
     {
+        _animator.Play(_idleAnimationName);
         _animator.Update(0f);
     }
     public void ChangeWeaponSortingLayer()
