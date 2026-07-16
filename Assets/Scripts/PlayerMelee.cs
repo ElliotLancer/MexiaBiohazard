@@ -1,5 +1,4 @@
 using System.Collections;
-using Unity.VisualScripting;
 using UnityEngine;
 
 public class PlayerMelee : MonoBehaviour
@@ -9,8 +8,12 @@ public class PlayerMelee : MonoBehaviour
     [SerializeField] private float _attackCooldown = 0.3f;
     [SerializeField] private int _damage = 8;
     [SerializeField] private Animator _hands;
-    [SerializeField] private Coroutine _attackRoutine;
     [SerializeField] private PlayerInteract _playerInteract;
+    [SerializeField] private LayerMask _attackMask;
+
+    private static int Punch = Animator.StringToHash("PlayerPunch");
+    private static int Idle = Animator.StringToHash("PlayerPunchIdle");
+    private Coroutine _attackRoutine;
     private bool _isAttacking;
     private bool _canAttack = true;
     private void Update()
@@ -19,23 +22,22 @@ public class PlayerMelee : MonoBehaviour
         {
             if (Input.GetMouseButtonDown(0))
             {
-                StartCoroutine(AttackRoutine());
+                Attack();
             }
         }
     }
     private void Attack()
     {
-        if (_isAttacking)
+        if (!_canAttack)
             return;
         _attackRoutine = StartCoroutine(AttackRoutine());
     }
     private IEnumerator AttackRoutine()
     {
-        _isAttacking = true;
         _canAttack = false;
-        _hands.Play("PlayerPunch", 0, 0f);
+        _hands.Play(Punch, 0, 0f);
         _playerInteract.CancelPutInBag();
-        Collider2D[] enemies = Physics2D.OverlapCircleAll(_attackPoint.position, _attackRadius);
+        Collider2D[] enemies = Physics2D.OverlapCircleAll(_attackPoint.position, _attackRadius, _attackMask);
         foreach (Collider2D enemy in enemies)
         {
             EnemyHealth enemyHealth = enemy.GetComponent<EnemyHealth>();
@@ -43,7 +45,6 @@ public class PlayerMelee : MonoBehaviour
             {
                 enemyHealth.TakeDamage(_damage);
             }
-
             EnemyProjectile projectile = enemy.GetComponent<EnemyProjectile>();
             if(projectile != null)
             {
@@ -52,21 +53,15 @@ public class PlayerMelee : MonoBehaviour
         }
         yield return new WaitForSeconds(_attackCooldown);
         _canAttack = true;
-        _isAttacking = false;
-    }
-    private void OnDrawGizmosSelected()
-    {
-        if (_attackPoint == null)
-            return;
-        Gizmos.color = Color.red;
-        Gizmos.DrawWireSphere(_attackPoint.position, _attackRadius);
     }
     public void CancelAttack()
     {
         if (_attackRoutine != null)
+        {
             StopCoroutine(_attackRoutine);
+            _attackRoutine = null;
+        }
         _canAttack = true;
-        _isAttacking = false;
-        _hands.Play("PlayerPunchIdle", 0, 0f);
+        _hands.Play(Idle, 0, 0f);
     }
 }

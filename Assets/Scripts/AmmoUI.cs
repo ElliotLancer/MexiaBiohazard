@@ -1,6 +1,5 @@
 using UnityEngine;
 using TMPro;
-using System.Diagnostics;
 public class AmmoUI : MonoBehaviour
 {
     [SerializeField] private Gun _gun;
@@ -27,11 +26,11 @@ public class AmmoUI : MonoBehaviour
         }
         if (isHands)
         {
-            _ammoText.text = " ";
+            _ammoText.text = "";
         }
         else
         {
-            _ammoText.text = _gun.CurrentAmmo + "/" + _gun.ReserveAmmo;
+            _ammoText.text = $"{_gun.CurrentAmmo}/{_gun.ReserveAmmo}";
         }
     }
 }

@@ -53,11 +53,11 @@ public class WeaponShopItem : MonoBehaviour
     }
     private void Buy()
     {
-        if (PlayerData.coins < _price)
+        if (PlayerData.Ñoins < _price)
             return;
-        PlayerData.coins -= _price;
+        PlayerData.Ñoins -= _price;
         _owned = true;
-        PlayerPrefs.SetInt("Coins", PlayerData.coins);
+        PlayerPrefs.SetInt("Coins", PlayerData.Ñoins);
         PlayerPrefs.SetInt(_weaponId + "_Owned", 1);
         PlayerPrefs.Save();
     }

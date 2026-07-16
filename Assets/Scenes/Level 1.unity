@@ -374,6 +374,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7278c2401e05c5f4bac1544865029acf, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!114 &360887730 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3424113706114913977, guid: 6a9be78797d23694881c80d98c3bd911, type: 3}
+  m_PrefabInstance: {fileID: 7348309202987422919}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f380f72a6f93b814bb38208507d0ac56, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1001 &476830376
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1936,6 +1947,11 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1572886076}
   m_CullTransparentMesh: 1
+--- !u!1 &1626194847 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1016644827976511792, guid: 6a9be78797d23694881c80d98c3bd911, type: 3}
+  m_PrefabInstance: {fileID: 7348309202987422919}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1688564899
 GameObject:
   m_ObjectHideFlags: 0
@@ -2137,6 +2153,11 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!1 &1928560279 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6382404779329440069, guid: 6a9be78797d23694881c80d98c3bd911, type: 3}
+  m_PrefabInstance: {fileID: 7348309202987422919}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1932241290
 GameObject:
   m_ObjectHideFlags: 0
@@ -2275,6 +2296,11 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1932241290}
   m_CullTransparentMesh: 1
+--- !u!1 &1934330745 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1105685976195959836, guid: 6a9be78797d23694881c80d98c3bd911, type: 3}
+  m_PrefabInstance: {fileID: 7348309202987422919}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1983048520
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2335,6 +2361,11 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 0}
   m_SourcePrefab: {fileID: 100100000, guid: c92da80ec162c6c45a83cefe60a1eec7, type: 3}
+--- !u!1 &2051961141 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 197753340955238305, guid: 6a9be78797d23694881c80d98c3bd911, type: 3}
+  m_PrefabInstance: {fileID: 7348309202987422919}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &2102411431
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2546,7 +2577,7 @@ MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 5047441416551644153, guid: 6a9be78797d23694881c80d98c3bd911, type: 3}
   m_PrefabInstance: {fileID: 7348309202987422919}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
+  m_GameObject: {fileID: 1626194847}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: bc4879b13fd3190499f3038cf5268ffb, type: 3}
@@ -2839,10 +2870,34 @@ PrefabInstance:
       propertyPath: _weaponUI
       value: 
       objectReference: {fileID: 1053701770}
+    - target: {fileID: 3424113706114913977, guid: 6a9be78797d23694881c80d98c3bd911, type: 3}
+      propertyPath: currentWeaponType
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3429016780185485177, guid: 6a9be78797d23694881c80d98c3bd911, type: 3}
       propertyPath: _weaponUI
       value: 
       objectReference: {fileID: 1053701770}
+    - target: {fileID: 3429016780185485177, guid: 6a9be78797d23694881c80d98c3bd911, type: 3}
+      propertyPath: _changeWeapon
+      value: 
+      objectReference: {fileID: 360887730}
+    - target: {fileID: 3429016780185485177, guid: 6a9be78797d23694881c80d98c3bd911, type: 3}
+      propertyPath: '_weapons.Array.data[0]'
+      value: 
+      objectReference: {fileID: 1934330745}
+    - target: {fileID: 3429016780185485177, guid: 6a9be78797d23694881c80d98c3bd911, type: 3}
+      propertyPath: '_weapons.Array.data[1]'
+      value: 
+      objectReference: {fileID: 2051961141}
+    - target: {fileID: 3429016780185485177, guid: 6a9be78797d23694881c80d98c3bd911, type: 3}
+      propertyPath: '_weapons.Array.data[2]'
+      value: 
+      objectReference: {fileID: 1626194847}
+    - target: {fileID: 3429016780185485177, guid: 6a9be78797d23694881c80d98c3bd911, type: 3}
+      propertyPath: '_weapons.Array.data[3]'
+      value: 
+      objectReference: {fileID: 1928560279}
     - target: {fileID: 3728224651938493780, guid: 6a9be78797d23694881c80d98c3bd911, type: 3}
       propertyPath: _moneyText
       value: 

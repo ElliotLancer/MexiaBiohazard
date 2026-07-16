@@ -5,16 +5,16 @@ public class Wallet : MonoBehaviour
     [SerializeField] private TMP_Text _moneyText;
     public void AddCoins (int amount)
     {
-        PlayerData.coins += amount;
-        PlayerPrefs.SetInt("Coins", PlayerData.coins);
+        PlayerData.Ñoins += amount;
+        PlayerPrefs.SetInt("Coins", PlayerData.Ñoins);
         PlayerPrefs.Save();
     }
     private void Start()
     {
-        PlayerData.coins = PlayerPrefs.GetInt("Coins", 0);
+        PlayerData.Ñoins = PlayerPrefs.GetInt("Coins", 0);
     }
     private void Update()
     {
-        _moneyText.text = $"{PlayerData.coins}";
+        _moneyText.text = $"{PlayerData.Ñoins}";
     }
 }

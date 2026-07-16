@@ -126,13 +126,13 @@ public class Gun : MonoBehaviour
         switch (_weapon.weapon)
         {
             case WeaponType.Pistol:
-                PlayerData.pistolAmmo = _reserveAmmo;
+                PlayerData.PistolAmmo = _reserveAmmo;
                 break;
             case WeaponType.Rifle:
-                PlayerData.rifleAmmo = _reserveAmmo;
+                PlayerData.RifleAmmo = _reserveAmmo;
                 break;
             case WeaponType.Shotgun:
-                PlayerData.shotgunAmmo = _reserveAmmo;
+                PlayerData.ShotgunAmmo = _reserveAmmo;
                 break;
         }
     }

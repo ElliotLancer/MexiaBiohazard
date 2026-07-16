@@ -40,7 +40,7 @@ public class Store : MonoBehaviour
 
         _defaultSecondaryWeapon.OnClickSecondary();
 
-        PlayerData.coins = PlayerPrefs.GetInt("Coins", 0);
+        PlayerData.Ñoins = PlayerPrefs.GetInt("Coins", 0);
 
         string primaryWeaponId = PlayerPrefs.GetString("PrimaryWeapon", "");
 

@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class ChangeWeapon : MonoBehaviour
 {
-    public WeaponType currentWeaponType;
+    public WeaponType CurrentWeaponType { get; private set; }
 
     [SerializeField] private Transform _shoulder;
     [SerializeField] private Transform _backShoulder;
@@ -10,6 +10,7 @@ public class ChangeWeapon : MonoBehaviour
     [SerializeField] private Transform _backForearm;
     [SerializeField] private Transform _hand;
     [SerializeField] private Transform _backHand;
+
     [SerializeField] private SpriteRenderer _handSprite;
     [SerializeField] private SpriteRenderer _backHandSprite;
 
@@ -17,17 +18,18 @@ public class ChangeWeapon : MonoBehaviour
     [SerializeField] private WeaponPose _riflePose;
     [SerializeField] private WeaponPose _shotgunPose;
     [SerializeField] private WeaponPose _punchPose;
+
     [SerializeField] private GameObject _weaponArmPoint;
     [SerializeField] private GameObject _meleeCombat;
     [SerializeField] private WeaponUI _weaponUI;
     [SerializeField] private AmmoUI _ammoUI;
-    [SerializeField] private Gun _currentGun;
     [SerializeField] private Animator _hands;
-
     [SerializeField] private RectTransform _rect;
-    public void UpdatePose()
+
+    private Gun _currentGun;
+    private void UpdatePose()
     {
-        switch (currentWeaponType)
+        switch (CurrentWeaponType)
         {
             case WeaponType.Pistol:
                 ApplyPose(_pistolPose);
@@ -46,7 +48,8 @@ public class ChangeWeapon : MonoBehaviour
     public void ChangeGun()
     {
         GetCurrentWeapon();
-        bool isHands = currentWeaponType == WeaponType.Hands;
+        UpdatePose();
+        bool isHands = CurrentWeaponType == WeaponType.Hands;
         if (isHands)
         {
             _ammoUI.HideAmmoUI();
@@ -59,14 +62,13 @@ public class ChangeWeapon : MonoBehaviour
         }
         _meleeCombat.SetActive(isHands);
 
-        _currentGun = _weaponArmPoint.GetComponentInChildren<Gun>();
         if (_currentGun != null)
         {
             _ammoUI.SetWeapon(_currentGun);
             _currentGun.CancelReload();
             _currentGun.SetAnimationToIdle();
         }
-        switch (currentWeaponType)
+        switch (CurrentWeaponType)
         {
             case WeaponType.Pistol:
                 _weaponUI.weaponImage.sprite = _weaponUI.pistol;
@@ -93,9 +95,6 @@ public class ChangeWeapon : MonoBehaviour
     private void Awake()
     {
         GetCurrentWeapon();
-    }
-    private void Update()
-    {
         UpdatePose();
     }
     private void ApplyPose(WeaponPose pose)
@@ -112,7 +111,7 @@ public class ChangeWeapon : MonoBehaviour
     private void GetCurrentWeapon()
     {
         Weapon weapon = _weaponArmPoint.GetComponentInChildren<Weapon>();
-        currentWeaponType = weapon != null ? weapon.weapon : WeaponType.Hands;
+        CurrentWeaponType = weapon != null ? weapon.weapon : WeaponType.Hands;
         _currentGun = _weaponArmPoint.GetComponentInChildren<Gun>();
     }
 }

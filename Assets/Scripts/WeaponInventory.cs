@@ -5,18 +5,16 @@ using System.Collections.Generic;
 public class WeaponInventory : MonoBehaviour
 {
     [SerializeField] private GameObject[] _weapons;
-    [SerializeField] private ChangeWeapon _currentWeapon;
-    [SerializeField] private PlayerMelee _melee;
+    [SerializeField] private ChangeWeapon _changeWeapon;
     [SerializeField] private WeaponUI _weaponUI;
+    [SerializeField] private PlayerMelee _melee;
 
-    private List<int> _availableWeapons = new();
-    private int _currentAvailableIndex = 0;
-    private int _currentIndex = 0;
+    private List<WeaponType> _availableWeapons = new();
+    private int _currentAvailableIndex;
+    private WeaponType _currentWeapon = WeaponType.Pistol;
     private void Start()
     {
         string primaryWeapon = PlayerPrefs.GetString("PrimaryWeapon", "");
-
-        string secondaryWeapon = PlayerPrefs.GetString("SecondaryWeapon", "pistol");
 
         bool hasPrimary = primaryWeapon == "shotgun" || primaryWeapon == "rifle";
 
@@ -24,15 +22,14 @@ public class WeaponInventory : MonoBehaviour
 
         _availableWeapons.Clear();
 
-        _availableWeapons.Add(0);
+        _availableWeapons.Add(WeaponType.Hands);
+        _availableWeapons.Add(WeaponType.Pistol);
 
         if (primaryWeapon == "shotgun")
-            _availableWeapons.Add(1);
+            _availableWeapons.Add(WeaponType.Shotgun);
 
         if (primaryWeapon == "rifle")
-            _availableWeapons.Add(2);
-
-        _availableWeapons.Add(3);
+            _availableWeapons.Add(WeaponType.Rifle);
 
         foreach (GameObject weapon in _weapons)
         {
@@ -40,57 +37,37 @@ public class WeaponInventory : MonoBehaviour
         }
 
         _currentAvailableIndex = 0;
-        _currentIndex = _availableWeapons[_currentAvailableIndex];
 
-        _weapons[_currentIndex].SetActive(true);
+        _weapons[(int)_currentWeapon].SetActive(true);
 
-        _currentWeapon.ChangeGun();
+        _changeWeapon.ChangeGun();
     }
     public void ChangeWeaponByQueue()
     {
-        Gun gun = _weapons[_currentIndex].GetComponent<Gun>();
-
-        if (gun != null)
-        {
-            gun.CancelReload();
-            gun.SetAnimationToIdle();
-            _melee.CancelAttack();
-        }
-
-        _weapons[_currentIndex].SetActive(false);
-
         _currentAvailableIndex++;
 
         if (_currentAvailableIndex >= _availableWeapons.Count)
             _currentAvailableIndex = 0;
 
-        _currentIndex = _availableWeapons[_currentAvailableIndex];
-
-        _weapons[_currentIndex].SetActive(true);
-
-        _currentWeapon.ChangeGun();
+        ChangeWeapon(_availableWeapons[_currentAvailableIndex]);
     }
-    private void ChangeWeaponByIndex(int index)
+    private void ChangeWeapon(WeaponType type)
     {
-        if (index < 0 || index >= _weapons.Length)
-            return;
-
-        Gun gun = _weapons[_currentIndex].GetComponent<Gun>();
+        Gun gun = _weapons[(int)_currentWeapon].GetComponent<Gun>();
 
         if (gun != null)
         {
             gun.CancelReload();
             gun.SetAnimationToIdle();
-            _melee.CancelAttack();
         }
+        _melee.CancelAttack();
 
-        _weapons[_currentIndex].SetActive(false);
+        _weapons[(int)_currentWeapon].SetActive(false);
 
-        _currentIndex = index;
+        _currentWeapon = type;
 
-        _weapons[_currentIndex].SetActive(true);
-
-        _currentWeapon.ChangeGun();
+        _weapons[(int)_currentWeapon].SetActive(true);
+        _changeWeapon.ChangeGun();
     }
     private void Update()
     {
@@ -98,17 +75,20 @@ public class WeaponInventory : MonoBehaviour
         {
             ChangeWeaponByQueue();
         }
+
         if (Input.GetKeyDown(KeyCode.Alpha1))
-            ChangeWeaponByIndex(3);
+            ChangeWeapon(WeaponType.Hands);
+
         if (Input.GetKeyDown(KeyCode.Alpha2))
-            ChangeWeaponByIndex(0);
+            ChangeWeapon(WeaponType.Pistol);
+
         if (Input.GetKeyDown(KeyCode.Alpha3))
         {
-            if (_availableWeapons.Contains(1))
-                ChangeWeaponByIndex(1);
+            if (_availableWeapons.Contains(WeaponType.Rifle))
+                ChangeWeapon(WeaponType.Rifle);
 
-            else if (_availableWeapons.Contains(2))
-                ChangeWeaponByIndex(2);
+            else if (_availableWeapons.Contains(WeaponType.Shotgun))
+                ChangeWeapon(WeaponType.Shotgun);
         }
     }
 }
