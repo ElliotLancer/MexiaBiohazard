@@ -1,12 +1,15 @@
+using System;
 using UnityEngine;
 using UnityEngine.Rendering;
 
 public class EnemyHealth : MonoBehaviour
 {
     [SerializeField] private int _maxHealth = 70;
+    [SerializeField] private int _sortingLayerOrder;
     [SerializeField] private DamagePopup _popupPrefab;
     [SerializeField] private SortingGroup _sorting;
-    [SerializeField] private int _sortingLayerOrder;
+
+    public event Action OnDeath;
 
     private IEnemyDeathHandler[] _deathHandlers;
 
@@ -23,7 +26,7 @@ public class EnemyHealth : MonoBehaviour
     {
         _health -= damage;
         _health = Mathf.Max(0, _health);
-        Vector3 offset = new Vector3(Random.Range(-0.3f, 0.3f), Random.Range(1.5f, 2f));
+        Vector3 offset = new Vector3(UnityEngine.Random.Range(-0.3f, 0.3f), UnityEngine.Random.Range(1.5f, 2f));
         DamagePopup popup = Instantiate(_popupPrefab, transform.position + offset, Quaternion.identity);
 
         popup.Setup(damage);
@@ -35,11 +38,13 @@ public class EnemyHealth : MonoBehaviour
     {
         if (_isDead)
             return;
+        _isDead = true;
         foreach (var deathHandler in _deathHandlers)
         {
             deathHandler.OnDeath();
         }
         _enemyRagdoll.EnableRagdoll();
+        OnDeath?.Invoke();
         int deadEnemyLayer = LayerMask.NameToLayer("DeadEnemy");
         _sorting.sortingLayerName = "DeadEnemy";
         _sorting.sortingOrder = _sortingLayerOrder;

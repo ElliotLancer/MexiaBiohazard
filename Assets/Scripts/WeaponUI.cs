@@ -3,14 +3,14 @@ using UnityEngine.UI;
 
 public class WeaponUI : MonoBehaviour
 {
-    [SerializeField] private Image weaponIcon;
-    [SerializeField] private Sprite pistol;
-    [SerializeField] private Sprite rifle;
-    [SerializeField] private Sprite shotgun;
-    [SerializeField] private Sprite hands;
-    [SerializeField] private Image[] slots;
-    [SerializeField] private Color mainSlotColor;
-    [SerializeField] private Color graySlotColor;
+    public Image weaponImage;
+    public Sprite pistol;
+    public Sprite rifle;
+    public Sprite shotgun;
+    public Sprite hands;
+    public Image[] slots;
+    public Color mainSlotColor;
+    public Color graySlotColor;
 
     public void ChangeSlot(int index)
     {

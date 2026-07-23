@@ -1,10 +1,9 @@
 using UnityEngine;
-using UnityEngine.InputSystem;
 
 public class Crosshair : MonoBehaviour
 {
+    [SerializeField] private Vector3 offset;
     private Camera _cam;
-    public Vector3 offset;
 
     private void Start()
     {

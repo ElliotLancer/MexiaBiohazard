@@ -195,7 +195,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8d2492a18a232aa4fa5c5a1f5d2ed2d3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  weapon: 0
+  _weapon: 1
+  _ammoType: 1
 --- !u!210 &8413534303607732705
 SortingGroup:
   m_ObjectHideFlags: 0
@@ -375,6 +376,9 @@ MonoBehaviour:
   _damage: 5
   _hands: {fileID: 1256179665948268571}
   _playerInteract: {fileID: 5087183476635875773}
+  _attackMask:
+    serializedVersion: 2
+    m_Bits: 525312
 --- !u!1 &355124501995720324
 GameObject:
   m_ObjectHideFlags: 0
@@ -1067,7 +1071,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8d2492a18a232aa4fa5c5a1f5d2ed2d3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  weapon: 1
+  _weapon: 2
+  _ammoType: 2
 --- !u!210 &4923877661082489687
 SortingGroup:
   m_ObjectHideFlags: 0
@@ -3273,7 +3278,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8d2492a18a232aa4fa5c5a1f5d2ed2d3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  weapon: 2
+  _weapon: 3
+  _ammoType: 3
 --- !u!210 &3853833818830743225
 SortingGroup:
   m_ObjectHideFlags: 0
@@ -3800,7 +3806,6 @@ GameObject:
   - component: {fileID: 1139899330165662762}
   - component: {fileID: 4253006333330578817}
   - component: {fileID: 1087446548815928483}
-  - component: {fileID: 8089334314870474479}
   - component: {fileID: 8578818313608912715}
   - component: {fileID: 6329862732645128308}
   - component: {fileID: 5758992101377162876}
@@ -3888,7 +3893,7 @@ MonoBehaviour:
   _maxHp: 100
   _hp: 100
   _isAlive: 0
-  _swapArm: {fileID: 8089334314870474479}
+  _swapArm: {fileID: 0}
   _playerFlash: {fileID: 8578818313608912715}
 --- !u!114 &4253006333330578817
 MonoBehaviour:
@@ -3915,7 +3920,6 @@ MonoBehaviour:
   - {fileID: 2072569694981058611}
   - {fileID: 5047441416551644153}
   - {fileID: 1087446548815928483}
-  - {fileID: 8089334314870474479}
   - {fileID: 8578818313608912715}
   - {fileID: 3424113706114913977}
   - {fileID: 3429016780185485177}
@@ -3944,25 +3948,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   health: {fileID: 1139899330165662762}
---- !u!114 &8089334314870474479
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7276793485432516575}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7b403c34589d96b4b9d28692f29acef2, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  _aliveArm: {fileID: 3649177741449969470}
-  _aliveBackArm: {fileID: 4448728228558862722}
-  _deadArm: {fileID: 4350086883185519746}
-  _deadBackArm: {fileID: 4451244564790471868}
-  _weapon: {fileID: 1016644827976511792}
-  _backLeg_1: {fileID: 5673640580800697938}
-  _backLeg_2: {fileID: 5998523347152184364}
 --- !u!114 &8578818313608912715
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4114,7 +4099,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f380f72a6f93b814bb38208507d0ac56, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  currentWeaponType: 0
   _shoulder: {fileID: 4516059337277237572}
   _backShoulder: {fileID: 9053156922432735289}
   _forearm: {fileID: 465751173063424881}
@@ -4163,7 +4147,6 @@ MonoBehaviour:
   _meleeCombat: {fileID: 326406490732492313}
   _weaponUI: {fileID: 0}
   _ammoUI: {fileID: 0}
-  _currentGun: {fileID: 0}
   _hands: {fileID: 1256179665948268571}
   _rect: {fileID: 0}
 --- !u!114 &3429016780185485177
@@ -4179,13 +4162,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _weapons:
-  - {fileID: 197753340955238305}
-  - {fileID: 6382404779329440069}
-  - {fileID: 1016644827976511792}
   - {fileID: 1105685976195959836}
-  _currentWeapon: {fileID: 3424113706114913977}
-  _melee: {fileID: 8465470083203697080}
+  - {fileID: 197753340955238305}
+  - {fileID: 1016644827976511792}
+  - {fileID: 6382404779329440069}
+  _changeWeapon: {fileID: 3424113706114913977}
   _weaponUI: {fileID: 0}
+  _melee: {fileID: 8465470083203697080}
 --- !u!210 &1146522431101155337
 SortingGroup:
   m_ObjectHideFlags: 0

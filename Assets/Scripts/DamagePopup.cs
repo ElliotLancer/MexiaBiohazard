@@ -1,7 +1,5 @@
 using UnityEngine;
 using TMPro;
-using System.Collections;
-using Unity.VisualScripting;
 public class DamagePopup : MonoBehaviour
 {
     [SerializeField] private TextMeshPro _popupText;
@@ -17,6 +15,6 @@ public class DamagePopup : MonoBehaviour
     }
     public void Setup(int damage)
     {
-        _popupText.text = $"{damage}";
+        _popupText.text = "-" + damage;
     }
 }

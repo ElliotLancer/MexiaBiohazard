@@ -6,11 +6,10 @@ public class PlayerHealth : MonoBehaviour
     [SerializeField] private int _maxHp = 100;
     [SerializeField] private int _hp;
     [SerializeField] private bool _isAlive;
-    [SerializeField] private ArmSwaper _swapArm;
+    [SerializeField] private ArmSwapper _swapArm;
     [SerializeField] private PlayerFlash _playerFlash;
 
     private PlayerRagdoll _playerRagdoll;
-
     public event Action OnHealthChanged;
     public event Action OnDeath;
 

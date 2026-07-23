@@ -28,7 +28,7 @@ public class Gun : MonoBehaviour
     [SerializeField] private PlayerInteract _interact;
     [SerializeField] private Weapon _weapon;
     [SerializeField] private AudioClip _shootSound;
-    [SerializeField] Animator _animator;
+    [SerializeField] private Animator _animator;
 
     private AudioSource _audio;
     private IShootPattern _shootPattern;
@@ -40,7 +40,7 @@ public class Gun : MonoBehaviour
     public bool isReloading { get; private set; }
     public Weapon CurrentWeaponType => _weapon;
 
-    private float lastShootTime;
+    private float _lastShootTime;
     private void Start()
     {
         SaveAmmo();
@@ -64,12 +64,12 @@ public class Gun : MonoBehaviour
     }
     private void Shoot()
     {
-        if (Time.time < lastShootTime + _fireRate)
+        if (Time.time < _lastShootTime + _fireRate)
             return;
         if (_currentAmmo <= 0)
             return;
 
-        lastShootTime = Time.time;
+        _lastShootTime = Time.time;
         _currentAmmo--;
 
         _audio.PlayOneShot(_shootSound);
@@ -123,7 +123,7 @@ public class Gun : MonoBehaviour
 
     private void SaveAmmo()
     {
-        switch (_weapon.weapon)
+        switch (_weapon.WeaponType)
         {
             case WeaponType.Pistol:
                 PlayerData.PistolAmmo = _reserveAmmo;

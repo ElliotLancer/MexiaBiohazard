@@ -4,29 +4,23 @@ public class AmmoUI : MonoBehaviour
 {
     [SerializeField] private Gun _gun;
     [SerializeField] private TMP_Text _ammoText;
-    private bool isHands;
     public void SetWeapon(Gun gun)
     {
         _gun = gun;
     }
     public void HideAmmoUI()
     {
-        isHands = true;
+        _ammoText.enabled = false;
     }
     public void ShowAmmoUI()
     {
-        isHands = false;
+        _ammoText.enabled = true;
     }
     private void Update()
     {
         if (_gun == null)
         {
-            _ammoText.enabled = false;
             return;
-        }
-        if (isHands)
-        {
-            _ammoText.text = "";
         }
         else
         {

@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 5435961404349850273}
   - component: {fileID: 6564248501765161581}
   - component: {fileID: 1005094900658368457}
-  m_Layer: 0
+  m_Layer: 19
   m_Name: ZombieWaspProjectile
   m_TagString: Untagged
   m_Icon: {fileID: 0}

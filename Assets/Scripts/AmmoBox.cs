@@ -10,38 +10,29 @@ public class AmmoBox : MonoBehaviour
     private int _ammoAmount;
     private void Start()
     {
-        int finalAmount = Random.Range(_minAmmoAmount, _maxAmmoAmount);
-        _ammoAmount = finalAmount;
+        _ammoAmount = Random.Range(_minAmmoAmount, _maxAmmoAmount);
     }
     private void OnTriggerEnter2D(Collider2D collision)
     {
         if (!collision.CompareTag("Trigger"))
             return;
+
         Gun[] guns = collision.transform.root.GetComponentsInChildren<Gun>(true);
+
+        if (guns.Length == 0)
+            return;
+
         foreach (Gun gun in guns)
         {
-            if (_ammoType == AmmoType.Pistol &&
-            gun.CurrentWeaponType.weapon == WeaponType.Pistol)
-            {
-                gun.AddAmmo(_ammoAmount);
-                break;
-            }
+            if (gun.CurrentWeaponType.AmmoType != _ammoType)
+                continue;
 
-            if (_ammoType == AmmoType.Rifle &&
-                gun.CurrentWeaponType.weapon == WeaponType.Rifle)
-            {
-                gun.AddAmmo(_ammoAmount);
-                break;
-            }
+            gun.AddAmmo(_ammoAmount);
 
-            if (_ammoType == AmmoType.Shotgun &&
-                gun.CurrentWeaponType.weapon == WeaponType.Shotgun)
-            {
-                gun.AddAmmo(_ammoAmount);
-                break;
-            }
+            AudioManager.Instance.Play(_audioClip);
+            Destroy(gameObject);
+            return;
         }
-        AudioManager.Instance.Play(_audioClip);
-        Destroy(gameObject);
+        
     }
 }

@@ -1,7 +1,5 @@
-using System.Runtime.CompilerServices;
 using UnityEngine;
 using System.Collections;
-using TMPro;
 
 public class EnemyAttack : MonoBehaviour
 {
@@ -10,22 +8,30 @@ public class EnemyAttack : MonoBehaviour
     [SerializeField] private float _attackTime = 1f;
 
     private Animator _animator;
-    private bool _isAttacking = false;
+    private EnemyHealth _enemyHealth;
     private EnemyMovement _movement;
     private PlayerHealth _playerHealth;
-    private bool _playerInRange;
+    private Coroutine _attackRoutine;
 
+    private bool _isAttacking = false;
+    private bool _playerInRange;
+    private void Awake()
+    {
+        _playerHealth = FindFirstObjectByType<PlayerHealth>();
+        _enemyHealth = GetComponentInParent<EnemyHealth>();
+    }
     private void Start()
     {
         _movement = GetComponentInParent<EnemyMovement>();
         _animator = GetComponentInParent<Animator>();
+        _enemyHealth.OnDeath += HandleEnemyDeath;
+        _playerHealth.OnDeath += StopAttack;
     }
     private void OnTriggerEnter2D(Collider2D other)
     {
         if (!other.CompareTag("Player"))
             return;
         _playerInRange = true;
-        _playerHealth = other.GetComponent<PlayerHealth>();
     }
     private void OnTriggerExit2D(Collider2D other)
     {
@@ -35,16 +41,10 @@ public class EnemyAttack : MonoBehaviour
     }
     private void Update()
     {
-        if (_playerHealth == null)
+        if (_playerHealth == null || _isAttacking || !_playerInRange)
             return;
-        if (!_isAttacking && _playerInRange)
-        {
-            StartCoroutine(AttackRoutine());
-        }
-        if (!_playerHealth.IsAlive)
-        {
-            StopAllCoroutines();
-        }
+
+        _attackRoutine = StartCoroutine(AttackRoutine());
     }
     private IEnumerator AttackRoutine()
     {
@@ -59,6 +59,7 @@ public class EnemyAttack : MonoBehaviour
         if (_movement != null)
             _movement.canMove = true;
 
+        _attackRoutine = null;
         _isAttacking = false;
     }
     public void Attack()
@@ -67,5 +68,23 @@ public class EnemyAttack : MonoBehaviour
         {
             _playerHealth.TakeDamage(_damage);
         }
+    }
+    public void StopAttack()
+    {
+        if (_attackRoutine != null)
+        {
+            StopCoroutine(_attackRoutine);
+            _attackRoutine = null;
+        }
+
+        if (_movement != null)
+            _movement.canMove = true;
+
+        _isAttacking = false;
+    }
+    private void HandleEnemyDeath()
+    {
+        if (_playerHealth != null)
+            _playerHealth.OnDeath -= StopAttack;
     }
 }

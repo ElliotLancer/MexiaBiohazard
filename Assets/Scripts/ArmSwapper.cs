@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class ArmSwaper : MonoBehaviour
+public class ArmSwapper : MonoBehaviour
 {
     [SerializeField] private GameObject _aliveArm;
     [SerializeField] private GameObject _aliveBackArm;
@@ -9,7 +9,9 @@ public class ArmSwaper : MonoBehaviour
     [SerializeField] private GameObject _weapon;
     [SerializeField] private GameObject _backLeg_1;
     [SerializeField] private GameObject _backLeg_2;
-    private void Start()
+    [SerializeField] private SpriteRenderer _renderer;
+    private int _deadSortingOrder = 7;
+    private void Awake()
     {
         SwapToAlive();
     }
@@ -19,10 +21,11 @@ public class ArmSwaper : MonoBehaviour
         _aliveBackArm.SetActive(false);
         _deadArm.SetActive(true);
         _deadBackArm.SetActive(true);
-        _weapon.transform.SetParent(null);
-        _weapon.GetComponent<SpriteRenderer>().sortingOrder = 7;
         _backLeg_1.SetActive(false);
         _backLeg_2.SetActive(false);
+
+        _weapon.transform.SetParent(null);
+        _renderer.sortingOrder = _deadSortingOrder;
     }
     public void SwapToAlive()
     {
@@ -31,5 +34,4 @@ public class ArmSwaper : MonoBehaviour
         _deadArm.SetActive(false);
         _deadBackArm.SetActive(false);
     }
-
 }

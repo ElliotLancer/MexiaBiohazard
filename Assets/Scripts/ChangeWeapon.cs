@@ -111,7 +111,7 @@ public class ChangeWeapon : MonoBehaviour
     private void GetCurrentWeapon()
     {
         Weapon weapon = _weaponArmPoint.GetComponentInChildren<Weapon>();
-        CurrentWeaponType = weapon != null ? weapon.weapon : WeaponType.Hands;
+        CurrentWeaponType = weapon != null ? weapon.WeaponType : WeaponType.Hands;
         _currentGun = _weaponArmPoint.GetComponentInChildren<Gun>();
     }
 }

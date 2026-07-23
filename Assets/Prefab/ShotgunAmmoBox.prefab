@@ -49,7 +49,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _minAmmoAmount: 5
   _maxAmmoAmount: 20
-  _ammoType: 2
+  _ammoType: 3
   _audioClip: {fileID: 8300000, guid: 2f5cb0ce6a150754cbd0893fca184bd6, type: 3}
 --- !u!61 &7234758598222482996
 BoxCollider2D:

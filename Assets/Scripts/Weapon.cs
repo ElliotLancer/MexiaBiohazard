@@ -2,5 +2,9 @@ using UnityEngine;
 
 public class Weapon : MonoBehaviour
 {
-    public WeaponType weapon;
+    [SerializeField] private WeaponType _weapon;
+    [SerializeField] private AmmoType _ammoType;
+
+    public WeaponType WeaponType => _weapon;
+    public AmmoType AmmoType => _ammoType;
 }
