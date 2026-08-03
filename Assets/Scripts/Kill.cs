@@ -1,13 +1,12 @@
 using UnityEngine;
-
 public class Kill : MonoBehaviour
 {
-    public PlayerHealth health;
+    [SerializeField] private PlayerHealth _health;
     void Update()
     {
-        if (Input.GetKeyDown(KeyCode.K))
+        if (Input.GetKeyDown(KeyCode.K) && _health != null)
         {
-            health.Die();
+            _health.Die();
         }
     }
 }

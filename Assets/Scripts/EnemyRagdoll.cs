@@ -11,7 +11,7 @@ public class EnemyRagdoll : MonoBehaviour
     [SerializeField] private MonoBehaviour[] _scripts;
     [SerializeField] private Animator _animator;
     [SerializeField] private Collider2D _enemyInteractZone;
-    private void Start()
+    private void Awake()
     {
         DisableRagdoll();
     }

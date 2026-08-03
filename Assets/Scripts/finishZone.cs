@@ -1,8 +1,7 @@
-using UnityEditor.SearchService;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
-public class finishZone : MonoBehaviour
+public class FinishZone : MonoBehaviour
 {
     [SerializeField] private WinUI _winUI;
     private void OnTriggerEnter2D(Collider2D other)

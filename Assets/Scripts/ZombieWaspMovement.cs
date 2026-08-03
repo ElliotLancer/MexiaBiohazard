@@ -35,7 +35,7 @@ public class ZombieWaspMovement : MonoBehaviour, IEnemyDeathHandler
     private void Update()
     {
         FlipUtility.FlipYRotation(transform, _targetPoint);
-        bool isRight = FlipUtility.IsOnRight(transform, _targetPoint);
+        bool isRight = FlipUtility.IsTurnedRight(transform, _targetPoint);
         if (_canFlip && isRight != _isOnRight)
         {
             _isOnRight = isRight;

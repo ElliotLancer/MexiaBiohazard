@@ -6,8 +6,11 @@ public class EnemyProjectile : MonoBehaviour
     [SerializeField] private float _lifeTime = 5f;
     [SerializeField] private int _damage = 10;
 
-    [SerializeField] private Rigidbody2D _rb;
-
+    private Rigidbody2D _rb;
+    private void Awake()
+    {
+        _rb = GetComponent<Rigidbody2D>();
+    }
     private void Start()
     {
         Destroy(gameObject, _lifeTime);
@@ -23,10 +26,10 @@ public class EnemyProjectile : MonoBehaviour
     {
         if (other.CompareTag("Player"))
         {
-            PlayerHealth player = other.GetComponent<PlayerHealth>();
-            if(player != null)
+            PlayerHealth playerHealth = other.GetComponent<PlayerHealth>();
+            if ( playerHealth != null)
             {
-                player.TakeDamage(_damage);
+                playerHealth.TakeDamage(_damage);
             }
             Destroy(gameObject);
         }

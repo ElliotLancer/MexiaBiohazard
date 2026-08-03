@@ -6,14 +6,17 @@ public class EnemyMovement : MonoBehaviour
     [SerializeField] private float _speed = 2;
     [SerializeField] private float _stopDistance = 1f;
     [SerializeField] private float _detectDistance = 10f;
+
     private HingeFlip _hinge;
-    private bool _isOnRight;
-    public bool canMove = true;
     private Animator _animator;
     private Transform _player;
     private Rigidbody2D _rb;
     private PlayerHealth _playerHealth;
+
+    private bool _turnedRight;
     private bool _canFlip;
+
+    public bool canMove = true;
     private void Awake()
     {
         _rb = GetComponent<Rigidbody2D>();
@@ -26,20 +29,21 @@ public class EnemyMovement : MonoBehaviour
         if (playerObject != null)
             _player = playerObject.transform;
 
-        PlayerHealth playerHealth = playerObject.GetComponentInParent<PlayerHealth>();
+        PlayerHealth playerHealth = playerObject.GetComponent<PlayerHealth>();
         if (playerHealth != null)
             _playerHealth = playerHealth;
-        _isOnRight = false;
+
+        _turnedRight = false;
         yield return new WaitForSeconds(0.1f);
         _canFlip = true;
     }
     private void Update()
     {
         FlipUtility.FlipYRotation(transform, _player);
-        bool isRight = FlipUtility.IsOnRight(transform, _player);
-        if (_canFlip && isRight != _isOnRight)
+        bool isFacingRight = FlipUtility.IsTurnedRight(transform, _player);
+        if (_canFlip && isFacingRight != _turnedRight)
         {
-            _isOnRight = isRight;
+            _turnedRight = isFacingRight;
             _hinge.Flip();
         }
     }
@@ -60,7 +64,6 @@ public class EnemyMovement : MonoBehaviour
         {
             Vector2 direction = (_player.position - transform.position).normalized;
             _rb.linearVelocity = new Vector2(direction.x * _speed, _rb.linearVelocity.y);
-
         }
         else
         {

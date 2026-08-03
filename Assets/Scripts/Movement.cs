@@ -51,5 +51,4 @@ public class Movement : MonoBehaviour
         float speed = _isCrouching ? _crouchSpeed : _movementSpeed;
         _rb.linearVelocity = new Vector2(_moveInput * speed, _rb.linearVelocity.y);
     }
-
 }

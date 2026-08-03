@@ -10,7 +10,7 @@ public static class FlipUtility
 
         obj.eulerAngles = rot;
     }
-    public static bool IsOnRight(Transform obj, Transform target)
+    public static bool IsTurnedRight(Transform obj, Transform target)
     {
         return target.position.x > obj.position.x;
     }

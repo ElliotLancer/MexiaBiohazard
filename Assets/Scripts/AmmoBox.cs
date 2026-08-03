@@ -14,7 +14,7 @@ public class AmmoBox : MonoBehaviour
     }
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        if (!collision.CompareTag("Trigger"))
+        if (!collision.CompareTag("PlayerCollector"))
             return;
 
         Gun[] guns = collision.transform.root.GetComponentsInChildren<Gun>(true);

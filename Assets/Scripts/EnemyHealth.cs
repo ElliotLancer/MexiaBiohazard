@@ -8,6 +8,8 @@ public class EnemyHealth : MonoBehaviour
     [SerializeField] private int _sortingLayerOrder;
     [SerializeField] private DamagePopup _popupPrefab;
     [SerializeField] private SortingGroup _sorting;
+    [SerializeField] private Vector2 _popupOffsetX = new Vector2(-0.3f, 0.3f);
+    [SerializeField] private Vector2 _popupOffsetY = new Vector2(1.5f, 2f);
 
     public event Action OnDeath;
 
@@ -26,7 +28,7 @@ public class EnemyHealth : MonoBehaviour
     {
         _health -= damage;
         _health = Mathf.Max(0, _health);
-        Vector3 offset = new Vector3(UnityEngine.Random.Range(-0.3f, 0.3f), UnityEngine.Random.Range(1.5f, 2f));
+        Vector3 offset = new Vector3(UnityEngine.Random.Range(_popupOffsetX.x, _popupOffsetX.y), UnityEngine.Random.Range(_popupOffsetY.x, _popupOffsetY.y));
         DamagePopup popup = Instantiate(_popupPrefab, transform.position + offset, Quaternion.identity);
 
         popup.Setup(damage);
@@ -38,13 +40,16 @@ public class EnemyHealth : MonoBehaviour
     {
         if (_isDead)
             return;
+
         _isDead = true;
+
         foreach (var deathHandler in _deathHandlers)
         {
             deathHandler.OnDeath();
         }
-        _enemyRagdoll.EnableRagdoll();
         OnDeath?.Invoke();
+
+        _enemyRagdoll.EnableRagdoll();
         int deadEnemyLayer = LayerMask.NameToLayer("DeadEnemy");
         _sorting.sortingLayerName = "DeadEnemy";
         _sorting.sortingOrder = _sortingLayerOrder;
@@ -54,7 +59,7 @@ public class EnemyHealth : MonoBehaviour
     {
         obj.layer = layer;
 
-        foreach(Transform child in obj.transform)
+        foreach (Transform child in obj.transform)
         {
             if (child.CompareTag("Trigger"))
             {
