@@ -30,9 +30,7 @@ public class SpawnItems : MonoBehaviour
             int coinAmount = Random.Range(_coinMin, _coinMax + 1);
             for (int i = 0; i < coinAmount; i++)
             {
-                GameObject coin = Instantiate(_coin, pos.position, Quaternion.identity);
-                Rigidbody2D rb = coin.GetComponent<Rigidbody2D>();
-                rb.AddForce(Random.insideUnitCircle * 1f, ForceMode2D.Impulse);
+                SpawnItem(_coin, pos);
             }
         }
         if (Random.value < _dollarChance)
@@ -40,43 +38,44 @@ public class SpawnItems : MonoBehaviour
             int dollarAmount = Random.Range(_dollarMin, _dollarMax + 1);
             for (int i = 0; i < dollarAmount; i++)
             {
-                GameObject dollar = Instantiate(_dollar, pos.position, Quaternion.identity);
-                Rigidbody2D rb = dollar.GetComponent<Rigidbody2D>();
-                rb.AddForce(Random.insideUnitCircle * 1f, ForceMode2D.Impulse);
+                SpawnItem(_dollar, pos);
             }
         }
         if (Random.value < _secondaryAmmoChance)
         {
-            int pistolAmmoAmount = Random.Range(_secondaryAmmoMin, _secondaryAmmoMax);
+            int pistolAmmoAmount = Random.Range(_secondaryAmmoMin, _secondaryAmmoMax + 1);
             for (int i = 0; i < pistolAmmoAmount; i++)
             {
-                GameObject pistolAmmo = Instantiate(_pistolAmmo, pos.position, Quaternion.identity);
-                Rigidbody2D rb = pistolAmmo.GetComponent<Rigidbody2D>();
-                rb.AddForce(Random.insideUnitCircle * 1f, ForceMode2D.Impulse);
+                SpawnItem(_pistolAmmo, pos);
             }
         }
         if (Random.value < _primaryAmmoChance)
         {
             string primaryWeapon = PlayerPrefs.GetString("PrimaryWeapon", "");
-            int primaryAmmoAmount = Random.Range(_primaryAmmoMin, _primaryAmmoMax);
+            int primaryAmmoAmount = Random.Range(_primaryAmmoMin, _primaryAmmoMax + 1);
+
             if (primaryWeapon == "rifle")
             {
                 for (int i = 0; i < primaryAmmoAmount; i++)
                 {
-                    GameObject rifleAmmo = Instantiate(_rifleAmmo, pos.position, Quaternion.identity);
-                    Rigidbody2D rb = rifleAmmo.GetComponent<Rigidbody2D>();
-                    rb.AddForce(Random.insideUnitCircle * 1f, ForceMode2D.Impulse);
+                    SpawnItem(_rifleAmmo, pos);
                 }
             }
             if (primaryWeapon == "shotgun")
             {
                 for (int i = 0; i < primaryAmmoAmount; i++)
                 {
-                    GameObject shotgunAmmo = Instantiate(_shotgunAmmo, pos.position, Quaternion.identity);
-                    Rigidbody2D rb = shotgunAmmo.GetComponent<Rigidbody2D>();
-                    rb.AddForce(Random.insideUnitCircle * 1f, ForceMode2D.Impulse);
+                    SpawnItem(_shotgunAmmo, pos);
                 }
             }
+        }
+    }
+    private void SpawnItem(GameObject prefab, Transform pos)
+    {
+        GameObject item = Instantiate(prefab, pos.position, Quaternion.identity);
+        if (item.TryGetComponent(out Rigidbody2D rb))
+        {
+            rb.AddForce(Random.insideUnitCircle, ForceMode2D.Impulse);
         }
     }
 }

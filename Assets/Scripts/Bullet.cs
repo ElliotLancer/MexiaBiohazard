@@ -44,6 +44,7 @@ public class Bullet : MonoBehaviour
                other.CompareTag("Weapon") ||
                other.CompareTag("Bullet") ||
                other.CompareTag("Trigger") ||
+               other.CompareTag("IgnoreBullet") ||
                other.gameObject.layer == LayerMask.NameToLayer("DeadEnemy");
     }
 }

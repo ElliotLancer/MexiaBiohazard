@@ -15,7 +15,7 @@ GameObject:
   - component: {fileID: 4464261429505962063}
   m_Layer: 10
   m_Name: Calf
-  m_TagString: HitBox
+  m_TagString: IgnoreBullet
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -180,7 +180,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0}
-  m_ConnectedAnchor: {x: -0.031000137, y: -0.8870001}
+  m_ConnectedAnchor: {x: -0.031002045, y: -0.8870001}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -190,6 +190,37 @@ HingeJoint2D:
   m_AngleLimits:
     m_LowerAngle: -60
     m_UpperAngle: 2
+--- !u!1 &31720502266938841
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7159602023475707942}
+  m_Layer: 10
+  m_Name: RaycastPoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7159602023475707942
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 31720502266938841}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.01, y: 2.19, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2914339342323196913}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1010135469638024883
 GameObject:
   m_ObjectHideFlags: 0
@@ -369,7 +400,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0}
-  m_ConnectedAnchor: {x: -0.8730003, y: -0.0239999}
+  m_ConnectedAnchor: {x: -0.8729985, y: -0.024000496}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -391,10 +422,9 @@ GameObject:
   - component: {fileID: 2362350144754820524}
   - component: {fileID: 5589929073075472362}
   - component: {fileID: 8530743843445147766}
-  - component: {fileID: 4392341905389080147}
   m_Layer: 10
   m_Name: Body
-  m_TagString: HitBox
+  m_TagString: IgnoreBullet
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -547,18 +577,6 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
---- !u!114 &4392341905389080147
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1124406293313075285}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 64377d8a09dfa464fbb4c0679c13bcab, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!1 &1592781727441694087
 GameObject:
   m_ObjectHideFlags: 0
@@ -574,7 +592,7 @@ GameObject:
   - component: {fileID: 8182653729403362587}
   m_Layer: 10
   m_Name: Hip
-  m_TagString: HitBox
+  m_TagString: IgnoreBullet
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -739,7 +757,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0}
-  m_ConnectedAnchor: {x: -0.038999557, y: 0.059000015}
+  m_ConnectedAnchor: {x: -0.03899765, y: 0.059000015}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -832,7 +850,7 @@ GameObject:
   - component: {fileID: 8561885106803270807}
   m_Layer: 10
   m_Name: Head
-  m_TagString: HitBox
+  m_TagString: IgnoreBullet
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1049,6 +1067,7 @@ Transform:
   m_Children:
   - {fileID: 1579821625736753160}
   - {fileID: 4825213135615102343}
+  - {fileID: 7159602023475707942}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!95 &3675282427141463999
@@ -1158,9 +1177,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 81b219217465f8343a9caa78fec11959, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _speed: 2.5
+  _speed: 3.5
   _stopDistance: 1
-  _detectDistance: 10
+  _detectDistance: 15
+  _raycastPoint: {fileID: 7159602023475707942}
+  _layer:
+    serializedVersion: 2
+    m_Bits: 2097152
   canMove: 1
 --- !u!114 &2293523473838262302
 MonoBehaviour:
@@ -1174,7 +1197,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1153e9d29b430654d908293779363684, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _backParts:
+  _objectsToDisable:
   - {fileID: 6459312826807784033}
   - {fileID: 3238176406305524833}
   - {fileID: 3787728141191148348}
@@ -1191,9 +1214,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _maxHealth: 70
+  _sortingLayerOrder: 2
   _popupPrefab: {fileID: 4153618865414618206, guid: c92da80ec162c6c45a83cefe60a1eec7, type: 3}
   _sorting: {fileID: 4590661094025445890}
-  _sortingLayerOrder: 2
+  _popupOffsetX: {x: -0.3, y: 0.3}
+  _popupOffsetY: {x: 1.5, y: 2}
 --- !u!114 &3242232563359309834
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1207,7 +1232,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _bagPrefab: {fileID: 4343352928943509222, guid: 6d0d851e3766c0642a3e58096d9510a2, type: 3}
-  _money: {fileID: -94732516736289111}
+  _moneySpawner: {fileID: -94732516736289111}
   _spawnPoint: {fileID: 1579821625736753160}
 --- !u!114 &2302193595235359825
 MonoBehaviour:
@@ -1305,7 +1330,6 @@ MonoBehaviour:
   - {fileID: 3964722162731006367}
   _animator: {fileID: 3675282427141463999}
   _enemyInteractZone: {fileID: 7729477742062019179}
-  _useTriggers: 1
 --- !u!1 &3238176406305524833
 GameObject:
   m_ObjectHideFlags: 0
@@ -1858,7 +1882,7 @@ GameObject:
   - component: {fileID: 2947877212137619968}
   m_Layer: 10
   m_Name: Toe
-  m_TagString: HitBox
+  m_TagString: IgnoreBullet
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -2022,7 +2046,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0}
-  m_ConnectedAnchor: {x: -0.010000229, y: -1.099}
+  m_ConnectedAnchor: {x: -0.0099983215, y: -1.099}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -2044,7 +2068,7 @@ GameObject:
   - component: {fileID: 1609059316943564268}
   m_Layer: 10
   m_Name: Cap
-  m_TagString: HitBox
+  m_TagString: IgnoreBullet
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0

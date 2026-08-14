@@ -11,10 +11,12 @@ public class PlayerMelee : MonoBehaviour
     [SerializeField] private PlayerInteract _playerInteract;
     [SerializeField] private LayerMask _attackMask;
 
+
     private static int Punch = Animator.StringToHash("PlayerPunch");
     private static int Idle = Animator.StringToHash("PlayerPunchIdle");
+
     private Coroutine _attackRoutine;
-    private bool _isAttacking;
+
     private bool _canAttack = true;
     private void Update()
     {
@@ -53,6 +55,7 @@ public class PlayerMelee : MonoBehaviour
         }
         yield return new WaitForSeconds(_attackCooldown);
         _canAttack = true;
+        _attackRoutine = null;
     }
     public void CancelAttack()
     {

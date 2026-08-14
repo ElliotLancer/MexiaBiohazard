@@ -2,7 +2,6 @@ using UnityEngine;
 
 public class WeaponSounds : MonoBehaviour
 {
-    [SerializeField] private AudioSource _audio;
     [SerializeField] private AudioClip _insertCartridgeSound;
     [SerializeField] private AudioClip _pumpSound;
     [SerializeField] private AudioClip _reloadStartSound;

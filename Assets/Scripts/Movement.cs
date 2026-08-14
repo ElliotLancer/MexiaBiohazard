@@ -9,6 +9,11 @@ public class Movement : MonoBehaviour
     [SerializeField] private Aim _aim;
     [SerializeField] private Animator animator;
 
+    [SerializeField] private Transform _raycastPoint;
+    [SerializeField] private Vector2 _raycastDirection = new Vector2(0f, 1f);
+    [SerializeField] private float _raycastDistance = 2f;
+    [SerializeField] private LayerMask _layer;
+
     [SerializeField] private Vector2 _crouchSize = new Vector2(1.13f, 3.7f);
     [SerializeField] private Vector2 _crouchOffset = new Vector2(0f, -0.25f);
 
@@ -34,6 +39,13 @@ public class Movement : MonoBehaviour
         animator.SetFloat("Speed", moveDirection);
 
         _isCrouching = Input.GetKey(KeyCode.LeftControl);
+
+        RaycastHit2D hit = Physics2D.Raycast(_raycastPoint.position, _raycastDirection, _raycastDistance, _layer);
+        if (hit.collider != null)
+        {
+            _isCrouching = true;
+        }
+        Debug.DrawRay(_raycastPoint.position, _raycastDirection * _raycastDistance, Color.red);
         if (_isCrouching)
         {
             _collider.size = _crouchSize;

@@ -318,7 +318,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 94ba14ed921ecd74ca3c676bd6abc291, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _audio: {fileID: 2084615019136974110}
   _insertCartridgeSound: {fileID: 8300000, guid: c35ddb0d90f59c242954fb6beb6a9ffc, type: 3}
   _pumpSound: {fileID: 8300000, guid: bf7dec586b70c3f45a1d9f417cdb7d70, type: 3}
   _reloadStartSound: {fileID: 8300000, guid: 91febdf1ccdb50b43aa449695f06d037, type: 3}
@@ -478,7 +477,6 @@ GameObject:
   - component: {fileID: 6873320585255168111}
   - component: {fileID: 8835575385077362775}
   - component: {fileID: 4402129613152421522}
-  - component: {fileID: 5736613082958311576}
   m_Layer: 20
   m_Name: Body
   m_TagString: PlayerBody
@@ -633,18 +631,6 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.84375, y: 1.5032835}
   m_EdgeRadius: 0
---- !u!114 &5736613082958311576
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 415080040435841582}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 64377d8a09dfa464fbb4c0679c13bcab, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!1 &702105146130712807
 GameObject:
   m_ObjectHideFlags: 0
@@ -1194,7 +1180,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 94ba14ed921ecd74ca3c676bd6abc291, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _audio: {fileID: 2084615019136974110}
   _insertCartridgeSound: {fileID: 8300000, guid: c35ddb0d90f59c242954fb6beb6a9ffc, type: 3}
   _pumpSound: {fileID: 8300000, guid: bf7dec586b70c3f45a1d9f417cdb7d70, type: 3}
   _reloadStartSound: {fileID: 8300000, guid: 91febdf1ccdb50b43aa449695f06d037, type: 3}
@@ -1366,7 +1351,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0}
-  m_ConnectedAnchor: {x: 0.03799996, y: 1.378}
+  m_ConnectedAnchor: {x: 0.038000025, y: 1.378}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -1787,7 +1772,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 94ba14ed921ecd74ca3c676bd6abc291, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _audio: {fileID: 2084615019136974110}
   _insertCartridgeSound: {fileID: 8300000, guid: c35ddb0d90f59c242954fb6beb6a9ffc, type: 3}
   _pumpSound: {fileID: 8300000, guid: bf7dec586b70c3f45a1d9f417cdb7d70, type: 3}
   _reloadStartSound: {fileID: 8300000, guid: 91febdf1ccdb50b43aa449695f06d037, type: 3}
@@ -3024,6 +3008,37 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!1 &6157531992561821952
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7190202052870378639}
+  m_Layer: 9
+  m_Name: RaycastPoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7190202052870378639
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6157531992561821952}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.089, y: 1.4, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 5033531024859692828}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &6382404779329440069
 GameObject:
   m_ObjectHideFlags: 0
@@ -3401,7 +3416,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 94ba14ed921ecd74ca3c676bd6abc291, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _audio: {fileID: 2084615019136974110}
   _insertCartridgeSound: {fileID: 8300000, guid: c35ddb0d90f59c242954fb6beb6a9ffc, type: 3}
   _pumpSound: {fileID: 8300000, guid: bf7dec586b70c3f45a1d9f417cdb7d70, type: 3}
   _reloadStartSound: {fileID: 8300000, guid: 91febdf1ccdb50b43aa449695f06d037, type: 3}
@@ -3629,7 +3643,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0}
-  m_ConnectedAnchor: {x: 0.027999846, y: -0.82100016}
+  m_ConnectedAnchor: {x: 0.027999904, y: -0.8210003}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -3699,7 +3713,7 @@ GameObject:
   - component: {fileID: 3728224651938493780}
   m_Layer: 15
   m_Name: InteractZone
-  m_TagString: Trigger
+  m_TagString: PlayerCollector
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -3839,6 +3853,7 @@ Transform:
   m_Children:
   - {fileID: 4504849294535690809}
   - {fileID: 1572949999064852219}
+  - {fileID: 7190202052870378639}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &6357338275229182901
@@ -3858,6 +3873,12 @@ MonoBehaviour:
   _collider: {fileID: 6329862732645128308}
   _aim: {fileID: 2072569694981058611}
   animator: {fileID: 6095404915290132711}
+  _raycastPoint: {fileID: 7190202052870378639}
+  _raycastDirection: {x: 0, y: 1}
+  _raycastDistance: 1
+  _layer:
+    serializedVersion: 2
+    m_Bits: 2097152
   _crouchSize: {x: 1.13, y: 3.7}
   _crouchOffset: {x: 0, y: -0.25}
 --- !u!114 &2072569694981058611
@@ -3916,11 +3937,10 @@ MonoBehaviour:
   - {fileID: 1685528813447119232}
   - {fileID: 7676717525517175991}
   - {fileID: 5480714680771227423}
-  _scripts:
+  _playerScripts:
   - {fileID: 6357338275229182901}
   - {fileID: 2072569694981058611}
-  - {fileID: 5047441416551644153}
-  - {fileID: 1087446548815928483}
+  - {fileID: 1139899330165662762}
   - {fileID: 8578818313608912715}
   - {fileID: 3424113706114913977}
   - {fileID: 3429016780185485177}
@@ -3949,7 +3969,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 45d42a7f37e6c3f469ddd1bf2b880a27, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  health: {fileID: 1139899330165662762}
+  _health: {fileID: 1139899330165662762}
 --- !u!114 &8578818313608912715
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4715,7 +4735,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0}
-  m_ConnectedAnchor: {x: 0.010152625, y: 0.09051488}
+  m_ConnectedAnchor: {x: 0.010152749, y: 0.09051477}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:

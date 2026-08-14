@@ -1,3 +1,4 @@
+using NUnit.Framework.Internal;
 using System.Collections;
 using UnityEngine;
 
@@ -6,19 +7,25 @@ public class ZombieWaspMovement : MonoBehaviour, IEnemyDeathHandler
     [SerializeField] private float _speed = 2;
     [SerializeField] private float _stopDistance = 1f;
     [SerializeField] private float _detectDistance = 10f;
+    [SerializeField] private bool _canMove = true;
+
+    [SerializeField] private LayerMask _layer;
+    [SerializeField] private float _obstacleCheckDistance = 1f;
+
     [SerializeField] private GameObject _projectilePrefab;
     [SerializeField] private Transform _firePoint;
     [SerializeField] private float _fireRate = 2f;
+
     [SerializeField] private Animator _animator;
     [SerializeField] private Transform _targetPoint;
     [SerializeField] private PlayerHealth _playerHealth;
-    [SerializeField] private bool _canMove = true;
 
-    private bool _isOnRight;
-    private HingeFlip _hinge;
+    private bool _isFacingRight;
     private bool _canShoot = true;
     private bool _canFlip;
     private Coroutine _shootRoutine;
+
+    private HingeFlip _hinge;
     private Rigidbody2D _rb;
     private void Awake()
     {
@@ -28,7 +35,7 @@ public class ZombieWaspMovement : MonoBehaviour, IEnemyDeathHandler
     private IEnumerator Start()
     {
         _shootRoutine = StartCoroutine(Shoot());
-        _isOnRight = false;
+        _isFacingRight = false;
         yield return null;
         _canFlip = true;
     }
@@ -36,9 +43,9 @@ public class ZombieWaspMovement : MonoBehaviour, IEnemyDeathHandler
     {
         FlipUtility.FlipYRotation(transform, _targetPoint);
         bool isRight = FlipUtility.IsTurnedRight(transform, _targetPoint);
-        if (_canFlip && isRight != _isOnRight)
+        if (_canFlip && isRight != _isFacingRight)
         {
-            _isOnRight = isRight;
+            _isFacingRight = isRight;
             _hinge.Flip();
         }
     }
@@ -62,6 +69,16 @@ public class ZombieWaspMovement : MonoBehaviour, IEnemyDeathHandler
         if (distance > _stopDistance && _playerHealth.IsAlive)
         {
             Vector2 direction = (_targetPoint.position - transform.position).normalized;
+
+            Vector2 raycastDirection = new Vector2(Mathf.Sign(_targetPoint.position.x - transform.position.x), 0f);
+            RaycastHit2D hit = Physics2D.Raycast(transform.position, raycastDirection, _obstacleCheckDistance, _layer);
+            if (hit.collider != null)
+            {
+                Stop();
+                _canShoot = false;
+                return;
+            }
+
             _rb.linearVelocity = new Vector2(direction.x * _speed, _rb.linearVelocity.y);
             _canShoot = true;
         }
@@ -103,7 +120,10 @@ public class ZombieWaspMovement : MonoBehaviour, IEnemyDeathHandler
     public void OnDeath()
     {
         if (_shootRoutine != null)
+        {
             StopCoroutine(_shootRoutine);
+            _shootRoutine = null;
+        }
     }
 }
 

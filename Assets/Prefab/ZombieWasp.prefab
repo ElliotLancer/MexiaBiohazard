@@ -80,7 +80,6 @@ GameObject:
   - component: {fileID: 1377516278064547294}
   - component: {fileID: 1878144658661788931}
   - component: {fileID: 4353561558302679693}
-  - component: {fileID: 5834155718988560383}
   m_Layer: 0
   m_Name: body
   m_TagString: Untagged
@@ -236,18 +235,6 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
---- !u!114 &5834155718988560383
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4196605399079615487}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 64377d8a09dfa464fbb4c0679c13bcab, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!1 &5849104828174356489
 GameObject:
   m_ObjectHideFlags: 0
@@ -427,7 +414,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0}
-  m_ConnectedAnchor: {x: 0.16048308, y: 0.19441217}
+  m_ConnectedAnchor: {x: 0.16048118, y: 0.19441229}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -616,7 +603,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0}
-  m_ConnectedAnchor: {x: -0.039016336, y: 0.26002565}
+  m_ConnectedAnchor: {x: -0.039014436, y: 0.26002553}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -901,16 +888,20 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 04e4e6b0e5b3fb746b5e30a50efa5389, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _speed: 2.5
+  _speed: 3.5
   _stopDistance: 7
-  _detectDistance: 12
-  _prefab: {fileID: 2799139497254142418, guid: 4c6d1d660a2ce5149be63f28d3148e39, type: 3}
+  _detectDistance: 14
+  _canMove: 1
+  _layer:
+    serializedVersion: 2
+    m_Bits: 2097152
+  _obstacleCheckDistance: 1
+  _projectilePrefab: {fileID: 2799139497254142418, guid: 4c6d1d660a2ce5149be63f28d3148e39, type: 3}
   _firePoint: {fileID: 7506914691321194454}
   _fireRate: 2
   _animator: {fileID: 6226283101117877464}
   _targetPoint: {fileID: 0}
   _playerHealth: {fileID: 0}
-  _canMove: 1
 --- !u!50 &4829418345031107560
 Rigidbody2D:
   serializedVersion: 5
@@ -1019,7 +1010,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _bagPrefab: {fileID: 4343352928943509222, guid: 6d0d851e3766c0642a3e58096d9510a2, type: 3}
-  _money: {fileID: 2869007529131940680}
+  _moneySpawner: {fileID: 2869007529131940680}
   _spawnPoint: {fileID: 3742598362868951951}
 --- !u!114 &3866472483567301276
 MonoBehaviour:
@@ -1092,9 +1083,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _maxHealth: 50
+  _sortingLayerOrder: 3
   _popupPrefab: {fileID: 4153618865414618206, guid: c92da80ec162c6c45a83cefe60a1eec7, type: 3}
   _sorting: {fileID: 6988799981968389919}
-  _sortingLayerOrder: 3
+  _popupOffsetX: {x: -0.3, y: 0.3}
+  _popupOffsetY: {x: 1.5, y: 2}
 --- !u!114 &1926831114542837794
 MonoBehaviour:
   m_ObjectHideFlags: 0

@@ -1,6 +1,5 @@
-using Unity.VisualScripting;
-using UnityEngine;
 using System.Collections.Generic;
+using UnityEngine;
 
 public class WeaponInventory : MonoBehaviour
 {
@@ -16,9 +15,9 @@ public class WeaponInventory : MonoBehaviour
     {
         string primaryWeapon = PlayerPrefs.GetString("PrimaryWeapon", "");
 
-        bool hasPrimary = primaryWeapon == "shotgun" || primaryWeapon == "rifle";
+        bool hasPrimary = primaryWeapon != "";
 
-        _weaponUI.slots[2].gameObject.SetActive(hasPrimary);
+        _weaponUI.SetPrimarySlotActive(hasPrimary);
 
         _availableWeapons.Clear();
 
@@ -26,17 +25,21 @@ public class WeaponInventory : MonoBehaviour
         _availableWeapons.Add(WeaponType.Pistol);
 
         if (primaryWeapon == "shotgun")
+        {
             _availableWeapons.Add(WeaponType.Shotgun);
+            _currentWeapon = WeaponType.Shotgun;
+        }
 
-        if (primaryWeapon == "rifle")
+        else if (primaryWeapon == "rifle")
+        {
             _availableWeapons.Add(WeaponType.Rifle);
+            _currentWeapon = WeaponType.Rifle;
+        }
 
         foreach (GameObject weapon in _weapons)
         {
             weapon.SetActive(false);
         }
-
-        _currentAvailableIndex = 0;
 
         _weapons[(int)_currentWeapon].SetActive(true);
 
@@ -44,16 +47,18 @@ public class WeaponInventory : MonoBehaviour
     }
     public void ChangeWeaponByQueue()
     {
+        ChangeWeapon(_availableWeapons[_currentAvailableIndex]);
+
         _currentAvailableIndex++;
 
         if (_currentAvailableIndex >= _availableWeapons.Count)
             _currentAvailableIndex = 0;
-
-        ChangeWeapon(_availableWeapons[_currentAvailableIndex]);
     }
     private void ChangeWeapon(WeaponType type)
     {
         Gun gun = _weapons[(int)_currentWeapon].GetComponent<Gun>();
+
+        _currentAvailableIndex = _availableWeapons.IndexOf(type);
 
         if (gun != null)
         {

@@ -13,7 +13,8 @@ public class ShotgunShoot : MonoBehaviour, IShootPattern
             GameObject bullet = Instantiate(bulletPrefab, firePoint.position, rotation);
             Vector2 dir = rotation * Vector2.up;
             Bullet bulletScript = bullet.GetComponent<Bullet>();
-            if(bulletScript != null)
+
+            if (bulletScript != null)
             {
                 bulletScript.Shoot(dir);
             }

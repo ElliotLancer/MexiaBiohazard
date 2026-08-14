@@ -1,7 +1,5 @@
-using System.Linq;
-using System.Runtime.CompilerServices;
-using UnityEngine;
 using System.Collections;
+using UnityEngine;
 
 public class PlayerFlash : MonoBehaviour
 {
@@ -12,7 +10,8 @@ public class PlayerFlash : MonoBehaviour
     private Color _originalColor;
     private void Start()
     { 
-        _originalColor = _sprites[0].color;
+        if (_sprites.Length > 0)
+            _originalColor = _sprites[0].color;
     }
     public void Flash()
     {
@@ -23,7 +22,7 @@ public class PlayerFlash : MonoBehaviour
     }
     private IEnumerator FlashRoutine()
     {
-        foreach(var sprite in _sprites)
+        foreach (var sprite in _sprites)
         {
             sprite.color = Color.red;
         }

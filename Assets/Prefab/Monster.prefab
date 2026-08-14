@@ -99,7 +99,7 @@ GameObject:
   - component: {fileID: 4347862089182331830}
   m_Layer: 0
   m_Name: monster_2
-  m_TagString: Untagged
+  m_TagString: IgnoreBullet
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -289,7 +289,7 @@ GameObject:
   - component: {fileID: 7805826193060390055}
   m_Layer: 10
   m_Name: moveTentecle
-  m_TagString: Untagged
+  m_TagString: IgnoreBullet
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -478,7 +478,7 @@ GameObject:
   - component: {fileID: 2420860845424721805}
   m_Layer: 0
   m_Name: monster_1
-  m_TagString: Untagged
+  m_TagString: IgnoreBullet
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1246,9 +1246,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _maxHealth: 70
+  _sortingLayerOrder: 1
   _popupPrefab: {fileID: 4153618865414618206, guid: c92da80ec162c6c45a83cefe60a1eec7, type: 3}
   _sorting: {fileID: 8450452971208389236}
-  _sortingLayerOrder: 1
+  _popupOffsetX: {x: -0.3, y: 0.3}
+  _popupOffsetY: {x: 1.5, y: 2}
 --- !u!114 &7196735044234569889
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1261,9 +1263,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 81b219217465f8343a9caa78fec11959, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _speed: 6
-  _stopDistance: 1.4
-  _detectDistance: 10
+  _speed: 9
+  _stopDistance: 1
+  _detectDistance: 15
+  _raycastPoint: {fileID: 452728129624704501}
+  _layer:
+    serializedVersion: 2
+    m_Bits: 2097152
   canMove: 1
 --- !u!95 &2829697137114136372
 Animator:
@@ -1331,7 +1337,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _bagPrefab: {fileID: 4343352928943509222, guid: 6d0d851e3766c0642a3e58096d9510a2, type: 3}
-  _money: {fileID: -6102672540367086997}
+  _moneySpawner: {fileID: -6102672540367086997}
   _spawnPoint: {fileID: 7339937647400941053}
 --- !u!114 &2945924004905675348
 MonoBehaviour:
@@ -1404,7 +1410,7 @@ GameObject:
   - component: {fileID: 8183958858002764850}
   m_Layer: 10
   m_Name: body
-  m_TagString: Untagged
+  m_TagString: IgnoreBullet
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0

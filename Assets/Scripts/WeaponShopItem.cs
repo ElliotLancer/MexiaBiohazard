@@ -1,7 +1,4 @@
-using TMPro;
-using Unity.Android.Gradle.Manifest;
 using UnityEngine;
-using UnityEngine.UI;
 
 public class WeaponShopItem : MonoBehaviour
 {
@@ -17,10 +14,12 @@ public class WeaponShopItem : MonoBehaviour
     [SerializeField] private Vector2 _widthAndHeight;
     [SerializeField] private Store _store;
     [SerializeField] private Sprite _weaponSprite;
+
     [SerializeField] private int _price;
     [SerializeField] private bool _owned;
     [SerializeField] private string _weaponName;
     [SerializeField] private string _weaponId;
+
     private bool _equiped;
     private void Awake()
     {
@@ -30,15 +29,16 @@ public class WeaponShopItem : MonoBehaviour
         if (_weaponId == secondaryWeaponId)
             _equiped = true;
     }
-    public void OnClickPrimary()
+    public void OnClick()
     {
-        _store.SelectPrimaryWeapon(this);
-        _store.ChangePrimaryWeapon(_weaponSprite, _widthAndHeight);
-    }
-    public void OnClickSecondary()
-    {
-        _store.SelectSecondaryWeapon(this);
-        _store.ChangeSecondaryWeapon(_weaponSprite, _widthAndHeight);
+        if (_weaponType == ShopWeaponType.Primary)
+        {
+            _store.SelectPrimaryWeapon(this);
+        }
+        else
+        {
+            _store.SelectSecondaryWeapon(this);
+        }
     }
     public void OnButtonClick()
     {
@@ -53,11 +53,12 @@ public class WeaponShopItem : MonoBehaviour
     }
     private void Buy()
     {
-        if (PlayerData.Ñoins < _price)
+        if (PlayerData.Coins < _price)
             return;
-        PlayerData.Ñoins -= _price;
+
+        PlayerData.SubtractCoins(_price);
         _owned = true;
-        PlayerPrefs.SetInt("Coins", PlayerData.Ñoins);
+        PlayerPrefs.SetInt("Coins", PlayerData.Coins);
         PlayerPrefs.SetInt(_weaponId + "_Owned", 1);
         PlayerPrefs.Save();
     }
@@ -87,7 +88,14 @@ public class WeaponShopItem : MonoBehaviour
         else
         {
             _equiped = false;
-            PlayerPrefs.SetString("PrimaryWeapon", "");
+            if (_weaponType == ShopWeaponType.Primary)
+            {
+                PlayerPrefs.SetString("PrimaryWeapon", "");
+            }
+            else
+            {
+                PlayerPrefs.SetString("SecondaryWeapon", "");
+            }
             PlayerPrefs.SetInt(_weaponId + "_Equipped", 0);
         }
 

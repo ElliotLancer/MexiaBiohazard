@@ -4,21 +4,19 @@ using UnityEngine;
 public class PlayerRagdoll : MonoBehaviour
 {
     [SerializeField] private Rigidbody2D[] _bodyParts;
-    [SerializeField] private MonoBehaviour[] _scripts;
+    [SerializeField] private MonoBehaviour[] _playerScripts;
     [SerializeField] private Gun[] _guns;
     [SerializeField] private Animator[] _gunAnimators;
     [SerializeField] private Animator _animator;
     [SerializeField] private Animator _rifleAnimator;
     [SerializeField] private Collider2D _mainCollider;
     [SerializeField] private Rigidbody2D _mainRb;
-    private void Start()
+    private void Awake()
     {
         DisableRagdoll();
     }
     public void EnableRagdoll()
     {
-        _animator.enabled = false;
-        _rifleAnimator.enabled = false;
         foreach (Rigidbody2D bodypart in _bodyParts)
         {
             bodypart.bodyType = RigidbodyType2D.Dynamic;
@@ -34,10 +32,13 @@ public class PlayerRagdoll : MonoBehaviour
             animator.Rebind();
             animator.enabled = false;
         }
-        foreach (MonoBehaviour script in _scripts)
+        foreach (MonoBehaviour script in _playerScripts)
         {
             script.enabled = false;
         }
+
+        _animator.enabled = false;
+        _rifleAnimator.enabled = false;
         _mainCollider.enabled = false;
         _mainRb.simulated = false;
     }
@@ -45,7 +46,6 @@ public class PlayerRagdoll : MonoBehaviour
     {
         foreach (Rigidbody2D bodypart in _bodyParts)
         {
-            bodypart.bodyType = RigidbodyType2D.Dynamic;
             bodypart.simulated = false;
         }
         _mainRb.simulated = true;

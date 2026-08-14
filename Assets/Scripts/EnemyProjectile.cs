@@ -39,7 +39,11 @@ public class EnemyProjectile : MonoBehaviour
         }
         if (other.CompareTag("Ground"))
         {
-            Destroy(gameObject);
+            BulletHitProjectile();
+        }
+        if (other.CompareTag("Wall"))
+        {
+            BulletHitProjectile();
         }
         
     }

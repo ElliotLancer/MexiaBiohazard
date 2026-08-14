@@ -1,13 +1,14 @@
 using UnityEngine;
-using System.Collections;
 
 public class PlayerInteract : MonoBehaviour
 {
     [SerializeField] private float _putTime = 3f;
     [SerializeField] private PutInBagUI _progressCircle;
-    private float _putTimer;
-    private PutInBag _enemyBag;
+
     private PutInBagUI _currentProgressCircle;
+    private PutInBag _enemyBag;
+
+    private float _putTimer;
     private void Update()
     {
         if (_enemyBag == null)
@@ -17,7 +18,12 @@ public class PlayerInteract : MonoBehaviour
         if (Input.GetKey(KeyCode.B))
         {
             _putTimer += Time.deltaTime;
-            _currentProgressCircle.SetProgress(_putTimer / _putTime);
+
+            if (_currentProgressCircle != null)
+            {
+                _currentProgressCircle.SetProgress(_putTimer / _putTime);
+            }
+
             if (_putTimer >= _putTime)
             {
                 if (_currentProgressCircle != null)
@@ -27,7 +33,6 @@ public class PlayerInteract : MonoBehaviour
                 }
                 _enemyBag.Put();
 
-                _currentProgressCircle = null;
                 _enemyBag = null;
                 _putTimer = 0f;
             }
@@ -35,6 +40,7 @@ public class PlayerInteract : MonoBehaviour
         else
         {
             _putTimer = 0f;
+
             if (_currentProgressCircle != null)
             {
                 _currentProgressCircle.SetProgress(0f);
@@ -63,6 +69,7 @@ public class PlayerInteract : MonoBehaviour
     {
         if (collision.gameObject.layer != LayerMask.NameToLayer("EnemyInteractZone"))
             return;
+
         PutInBag inbag = collision.GetComponentInParent<PutInBag>();
         if (inbag != null && inbag == _enemyBag)
         {

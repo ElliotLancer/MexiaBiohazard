@@ -1097,7 +1097,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 976691773}
         m_TargetAssemblyTypeName: WeaponShopItem, Assembly-CSharp
-        m_MethodName: OnClickSecondary
+        m_MethodName: OnClick
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -2022,7 +2022,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 1401704519}
         m_TargetAssemblyTypeName: WeaponShopItem, Assembly-CSharp
-        m_MethodName: OnClickPrimary
+        m_MethodName: OnClick
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -2327,7 +2327,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 1436221360}
         m_TargetAssemblyTypeName: WeaponShopItem, Assembly-CSharp
-        m_MethodName: OnClickPrimary
+        m_MethodName: OnClick
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}

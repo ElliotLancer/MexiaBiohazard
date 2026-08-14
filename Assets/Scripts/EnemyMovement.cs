@@ -6,6 +6,8 @@ public class EnemyMovement : MonoBehaviour
     [SerializeField] private float _speed = 2;
     [SerializeField] private float _stopDistance = 1f;
     [SerializeField] private float _detectDistance = 10f;
+    [SerializeField] private Transform _raycastPoint;
+    [SerializeField] private LayerMask _layer;
 
     private HingeFlip _hinge;
     private Animator _animator;
@@ -39,7 +41,7 @@ public class EnemyMovement : MonoBehaviour
     }
     private void Update()
     {
-        FlipUtility.FlipYRotation(transform, _player);
+        //FlipUtility.FlipYRotation(transform, _player);
         bool isFacingRight = FlipUtility.IsTurnedRight(transform, _player);
         if (_canFlip && isFacingRight != _turnedRight)
         {
@@ -63,6 +65,15 @@ public class EnemyMovement : MonoBehaviour
         if (distance > _stopDistance && _playerHealth.IsAlive)
         {
             Vector2 direction = (_player.position - transform.position).normalized;
+
+            Vector2 raycastDirection = new Vector2(Mathf.Sign(_player.position.x - transform.position.x), 0f);
+            RaycastHit2D hit = Physics2D.Raycast(_raycastPoint.position, raycastDirection, _stopDistance, _layer);
+            if (hit.collider != null)
+            {
+                Stop();
+                return;
+            }
+
             _rb.linearVelocity = new Vector2(direction.x * _speed, _rb.linearVelocity.y);
         }
         else

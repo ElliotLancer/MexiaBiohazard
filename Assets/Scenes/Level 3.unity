@@ -169,11 +169,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3421150053891548221, guid: aebd54b18523e8543914a992e224907a, type: 3}
       propertyPath: m_ConnectedAnchor.x
-      value: 0.16048118
+      value: 0.16048308
       objectReference: {fileID: 0}
     - target: {fileID: 3421150053891548221, guid: aebd54b18523e8543914a992e224907a, type: 3}
       propertyPath: m_ConnectedAnchor.y
-      value: 0.19441229
+      value: 0.19441217
       objectReference: {fileID: 0}
     - target: {fileID: 4171271302078674126, guid: aebd54b18523e8543914a992e224907a, type: 3}
       propertyPath: _speed
@@ -201,23 +201,27 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4633745993506673066, guid: aebd54b18523e8543914a992e224907a, type: 3}
       propertyPath: m_ConnectedAnchor.x
-      value: -0.039014436
+      value: -0.03901632
       objectReference: {fileID: 0}
     - target: {fileID: 4633745993506673066, guid: aebd54b18523e8543914a992e224907a, type: 3}
       propertyPath: m_ConnectedAnchor.y
-      value: 0.26002553
+      value: 0.2600259
       objectReference: {fileID: 0}
     - target: {fileID: 6752462605550324026, guid: aebd54b18523e8543914a992e224907a, type: 3}
       propertyPath: m_ConnectedAnchor.x
-      value: -0.22365591
+      value: -0.22365685
       objectReference: {fileID: 0}
     - target: {fileID: 6752462605550324026, guid: aebd54b18523e8543914a992e224907a, type: 3}
       propertyPath: m_ConnectedAnchor.y
-      value: 0.008665569
+      value: 0.008665631
       objectReference: {fileID: 0}
     - target: {fileID: 7987068908061088968, guid: aebd54b18523e8543914a992e224907a, type: 3}
       propertyPath: m_Name
       value: ZombieWasp (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7987068908061088968, guid: aebd54b18523e8543914a992e224907a, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -289,6 +293,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 869795281}
     - target: {fileID: 4171271302078674126, guid: aebd54b18523e8543914a992e224907a, type: 3}
+      propertyPath: _layer.m_Bits
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4171271302078674126, guid: aebd54b18523e8543914a992e224907a, type: 3}
       propertyPath: _playerHealth
       value: 
       objectReference: {fileID: 360887725}
@@ -324,6 +332,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: ZombieWasp (7)
       objectReference: {fileID: 0}
+    - target: {fileID: 7987068908061088968, guid: aebd54b18523e8543914a992e224907a, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -347,7 +359,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 384744051454409840, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_ConnectedAnchor.x
-      value: 0.09600067
+      value: 0.0960083
       objectReference: {fileID: 0}
     - target: {fileID: 384744051454409840, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_ConnectedAnchor.y
@@ -355,7 +367,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 808162688651965544, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_ConnectedAnchor.x
-      value: 0.08300018
+      value: 0.08300781
       objectReference: {fileID: 0}
     - target: {fileID: 808162688651965544, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_ConnectedAnchor.y
@@ -364,6 +376,10 @@ PrefabInstance:
     - target: {fileID: 2409026244894012855, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_Name
       value: ZombieMan (10)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2409026244894012855, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2914339342323196913, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_LocalPosition.x
@@ -407,11 +423,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2947877212137619968, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_ConnectedAnchor.x
-      value: -0.010002136
+      value: -0.010009766
       objectReference: {fileID: 0}
     - target: {fileID: 4464261429505962063, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_ConnectedAnchor.x
-      value: -0.03099823
+      value: -0.0309906
       objectReference: {fileID: 0}
     - target: {fileID: 4464261429505962063, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_ConnectedAnchor.y
@@ -419,11 +435,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4466856775111496080, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_ConnectedAnchor.x
-      value: -0.8729985
+      value: -0.87300575
       objectReference: {fileID: 0}
     - target: {fileID: 4466856775111496080, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_ConnectedAnchor.y
-      value: -0.024000496
+      value: -0.023998111
       objectReference: {fileID: 0}
     - target: {fileID: 8182653729403362587, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_ConnectedAnchor.x
@@ -446,25 +462,9 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 245904867320205943, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
-      propertyPath: _speed
-      value: 3.5
-      objectReference: {fileID: 0}
-    - target: {fileID: 245904867320205943, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
-      propertyPath: _detectDistance
-      value: 15
-      objectReference: {fileID: 0}
-    - target: {fileID: 384744051454409840, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
-      propertyPath: m_ConnectedAnchor.x
-      value: 0.09600067
-      objectReference: {fileID: 0}
     - target: {fileID: 384744051454409840, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_ConnectedAnchor.y
       value: 1.289
-      objectReference: {fileID: 0}
-    - target: {fileID: 808162688651965544, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
-      propertyPath: m_ConnectedAnchor.x
-      value: 0.08300018
       objectReference: {fileID: 0}
     - target: {fileID: 808162688651965544, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_ConnectedAnchor.y
@@ -526,14 +526,6 @@ PrefabInstance:
       propertyPath: m_ConnectedAnchor.y
       value: -0.88699996
       objectReference: {fileID: 0}
-    - target: {fileID: 4466856775111496080, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
-      propertyPath: m_ConnectedAnchor.x
-      value: -0.8729985
-      objectReference: {fileID: 0}
-    - target: {fileID: 4466856775111496080, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
-      propertyPath: m_ConnectedAnchor.y
-      value: -0.024000496
-      objectReference: {fileID: 0}
     - target: {fileID: 8182653729403362587, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_ConnectedAnchor.x
       value: -0.039001465
@@ -558,9 +550,9 @@ GameObject:
   - component: {fileID: 189788105}
   - component: {fileID: 189788107}
   - component: {fileID: 189788106}
-  m_Layer: 0
+  m_Layer: 21
   m_Name: Square (4)
-  m_TagString: Untagged
+  m_TagString: Wall
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -574,8 +566,8 @@ Transform:
   m_GameObject: {fileID: 189788104}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 28.63, y: -4.6, z: 0.3236906}
-  m_LocalScale: {x: 3.38, y: 5.540619, z: 1}
+  m_LocalPosition: {x: 28.63, y: -4.692, z: 0.3236906}
+  m_LocalScale: {x: 3.38, y: 5.7245674, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1688564900}
@@ -882,6 +874,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: ZombieWasp (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 7987068908061088968, guid: aebd54b18523e8543914a992e224907a, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -970,6 +966,10 @@ PrefabInstance:
     - target: {fileID: 8750504800223695333, guid: 2bf108042e948f347b54af7420d1db71, type: 3}
       propertyPath: m_Name
       value: Monster (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 8750504800223695333, guid: 2bf108042e948f347b54af7420d1db71, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1113,11 +1113,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3421150053891548221, guid: aebd54b18523e8543914a992e224907a, type: 3}
       propertyPath: m_ConnectedAnchor.x
-      value: 0.1604926
+      value: 0.16048498
       objectReference: {fileID: 0}
     - target: {fileID: 3421150053891548221, guid: aebd54b18523e8543914a992e224907a, type: 3}
       propertyPath: m_ConnectedAnchor.y
-      value: 0.19441156
+      value: 0.19441205
       objectReference: {fileID: 0}
     - target: {fileID: 4171271302078674126, guid: aebd54b18523e8543914a992e224907a, type: 3}
       propertyPath: _speed
@@ -1133,19 +1133,19 @@ PrefabInstance:
       objectReference: {fileID: 360887725}
     - target: {fileID: 4263838140376003126, guid: aebd54b18523e8543914a992e224907a, type: 3}
       propertyPath: m_ConnectedAnchor.x
-      value: 0.0068414845
+      value: 0.00683387
       objectReference: {fileID: 0}
     - target: {fileID: 4263838140376003126, guid: aebd54b18523e8543914a992e224907a, type: 3}
       propertyPath: m_ConnectedAnchor.y
-      value: -0.25707713
+      value: -0.25707665
       objectReference: {fileID: 0}
     - target: {fileID: 4633745993506673066, guid: aebd54b18523e8543914a992e224907a, type: 3}
       propertyPath: m_ConnectedAnchor.x
-      value: -0.03900682
+      value: -0.039014436
       objectReference: {fileID: 0}
     - target: {fileID: 4633745993506673066, guid: aebd54b18523e8543914a992e224907a, type: 3}
       propertyPath: m_ConnectedAnchor.y
-      value: 0.26002505
+      value: 0.26002553
       objectReference: {fileID: 0}
     - target: {fileID: 6752462605550324026, guid: aebd54b18523e8543914a992e224907a, type: 3}
       propertyPath: m_ConnectedAnchor.x
@@ -1158,6 +1158,10 @@ PrefabInstance:
     - target: {fileID: 7987068908061088968, guid: aebd54b18523e8543914a992e224907a, type: 3}
       propertyPath: m_Name
       value: ZombieWasp (6)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7987068908061088968, guid: aebd54b18523e8543914a992e224907a, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1199,6 +1203,10 @@ PrefabInstance:
     - target: {fileID: 2409026244894012855, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_Name
       value: ZombieMan (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2409026244894012855, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2914339342323196913, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1510,6 +1518,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: ZombieWasp (5)
       objectReference: {fileID: 0}
+    - target: {fileID: 7987068908061088968, guid: aebd54b18523e8543914a992e224907a, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1533,7 +1545,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 384744051454409840, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_ConnectedAnchor.x
-      value: 0.09600067
+      value: 0.0960083
       objectReference: {fileID: 0}
     - target: {fileID: 384744051454409840, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_ConnectedAnchor.y
@@ -1541,7 +1553,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 808162688651965544, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_ConnectedAnchor.x
-      value: 0.08300018
+      value: 0.08300781
       objectReference: {fileID: 0}
     - target: {fileID: 808162688651965544, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_ConnectedAnchor.y
@@ -1550,6 +1562,10 @@ PrefabInstance:
     - target: {fileID: 2409026244894012855, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_Name
       value: ZombieMan (11)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2409026244894012855, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2914339342323196913, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1593,11 +1609,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2947877212137619968, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_ConnectedAnchor.x
-      value: -0.0099983215
+      value: -0.010009766
       objectReference: {fileID: 0}
     - target: {fileID: 4464261429505962063, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_ConnectedAnchor.x
-      value: -0.031002045
+      value: -0.0309906
       objectReference: {fileID: 0}
     - target: {fileID: 4464261429505962063, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_ConnectedAnchor.y
@@ -1605,15 +1621,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4466856775111496080, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_ConnectedAnchor.x
-      value: -0.8729985
+      value: -0.87300575
       objectReference: {fileID: 0}
     - target: {fileID: 4466856775111496080, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_ConnectedAnchor.y
-      value: -0.024000496
+      value: -0.023998111
       objectReference: {fileID: 0}
     - target: {fileID: 8182653729403362587, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_ConnectedAnchor.x
-      value: -0.03899765
+      value: -0.039001465
       objectReference: {fileID: 0}
     - target: {fileID: 8182653729403362587, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_ConnectedAnchor.y
@@ -1874,8 +1890,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _target: {fileID: 360887720}
   _speed: 20
-  offsetX: 1
-  offsetY: 0
+  offset: {x: 1, y: 0}
 --- !u!1001 &939652034
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1947,6 +1962,10 @@ PrefabInstance:
     - target: {fileID: 8750504800223695333, guid: 2bf108042e948f347b54af7420d1db71, type: 3}
       propertyPath: m_Name
       value: Monster (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 8750504800223695333, guid: 2bf108042e948f347b54af7420d1db71, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2132,9 +2151,10 @@ GameObject:
   m_Component:
   - component: {fileID: 1066498527}
   - component: {fileID: 1066498528}
-  m_Layer: 0
+  - component: {fileID: 1066498529}
+  m_Layer: 21
   m_Name: Square (2)
-  m_TagString: Untagged
+  m_TagString: Wall
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -2209,6 +2229,52 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!61 &1066498529
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1066498526}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 1, y: 1}
+    newSize: {x: 1, y: 1}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 1, y: 1}
+  m_EdgeRadius: 0
 --- !u!1001 &1068262240
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2244,6 +2310,10 @@ PrefabInstance:
     - target: {fileID: 2409026244894012855, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_Name
       value: ZombieMan (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2409026244894012855, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2914339342323196913, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_LocalPosition.x
@@ -2327,6 +2397,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 230941093491608785, guid: 2bf108042e948f347b54af7420d1db71, type: 3}
+      propertyPath: m_ConnectedAnchor.x
+      value: -0.055007935
+      objectReference: {fileID: 0}
+    - target: {fileID: 230941093491608785, guid: 2bf108042e948f347b54af7420d1db71, type: 3}
       propertyPath: m_ConnectedAnchor.y
       value: -0.6450001
       objectReference: {fileID: 0}
@@ -2372,7 +2446,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4347862089182331830, guid: 2bf108042e948f347b54af7420d1db71, type: 3}
       propertyPath: m_ConnectedAnchor.x
-      value: -0.06600189
+      value: -0.06600952
       objectReference: {fileID: 0}
     - target: {fileID: 7196735044234569889, guid: 2bf108042e948f347b54af7420d1db71, type: 3}
       propertyPath: _stopDistance
@@ -2385,6 +2459,10 @@ PrefabInstance:
     - target: {fileID: 8750504800223695333, guid: 2bf108042e948f347b54af7420d1db71, type: 3}
       propertyPath: m_Name
       value: Monster (8)
+      objectReference: {fileID: 0}
+    - target: {fileID: 8750504800223695333, guid: 2bf108042e948f347b54af7420d1db71, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2413,7 +2491,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 384744051454409840, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_ConnectedAnchor.y
-      value: 1.2890002
+      value: 1.289
       objectReference: {fileID: 0}
     - target: {fileID: 808162688651965544, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_ConnectedAnchor.x
@@ -2421,11 +2499,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 808162688651965544, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_ConnectedAnchor.y
-      value: 1.6050001
+      value: 1.605
       objectReference: {fileID: 0}
     - target: {fileID: 2409026244894012855, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_Name
       value: ZombieMan (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2409026244894012855, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2914339342323196913, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_LocalPosition.x
@@ -2477,7 +2559,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4464261429505962063, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_ConnectedAnchor.y
-      value: -0.88699985
+      value: -0.88699996
       objectReference: {fileID: 0}
     - target: {fileID: 4466856775111496080, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_ConnectedAnchor.x
@@ -2493,7 +2575,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8182653729403362587, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_ConnectedAnchor.y
-      value: 0.059000015
+      value: 0.058999896
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2511,9 +2593,9 @@ GameObject:
   - component: {fileID: 1243214268}
   - component: {fileID: 1243214270}
   - component: {fileID: 1243214269}
-  m_Layer: 0
+  m_Layer: 21
   m_Name: Square (5)
-  m_TagString: Untagged
+  m_TagString: Wall
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -2527,8 +2609,8 @@ Transform:
   m_GameObject: {fileID: 1243214267}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -3.22, y: -4.6, z: 0.3236906}
-  m_LocalScale: {x: 1.61, y: 5.540619, z: 1}
+  m_LocalPosition: {x: -3.22, y: -4.7131, z: 0.3236906}
+  m_LocalScale: {x: 1.61, y: 5.766676, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1688564900}
@@ -2710,6 +2792,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Monster (5)
       objectReference: {fileID: 0}
+    - target: {fileID: 8750504800223695333, guid: 2bf108042e948f347b54af7420d1db71, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2723,6 +2809,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 230941093491608785, guid: 2bf108042e948f347b54af7420d1db71, type: 3}
+      propertyPath: m_ConnectedAnchor.x
+      value: -0.055007935
+      objectReference: {fileID: 0}
     - target: {fileID: 230941093491608785, guid: 2bf108042e948f347b54af7420d1db71, type: 3}
       propertyPath: m_ConnectedAnchor.y
       value: -0.6450001
@@ -2767,9 +2857,17 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3291614967682695136, guid: 2bf108042e948f347b54af7420d1db71, type: 3}
+      propertyPath: m_ConnectedAnchor.x
+      value: 0.51619947
+      objectReference: {fileID: 0}
+    - target: {fileID: 3291614967682695136, guid: 2bf108042e948f347b54af7420d1db71, type: 3}
+      propertyPath: m_ConnectedAnchor.y
+      value: 0.4987569
+      objectReference: {fileID: 0}
     - target: {fileID: 4347862089182331830, guid: 2bf108042e948f347b54af7420d1db71, type: 3}
       propertyPath: m_ConnectedAnchor.x
-      value: -0.06600189
+      value: -0.06600952
       objectReference: {fileID: 0}
     - target: {fileID: 7196735044234569889, guid: 2bf108042e948f347b54af7420d1db71, type: 3}
       propertyPath: _speed
@@ -2786,6 +2884,10 @@ PrefabInstance:
     - target: {fileID: 8750504800223695333, guid: 2bf108042e948f347b54af7420d1db71, type: 3}
       propertyPath: m_Name
       value: Monster (4)
+      objectReference: {fileID: 0}
+    - target: {fileID: 8750504800223695333, guid: 2bf108042e948f347b54af7420d1db71, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2827,6 +2929,10 @@ PrefabInstance:
     - target: {fileID: 2409026244894012855, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_Name
       value: ZombieMan (6)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2409026244894012855, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2914339342323196913, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_LocalPosition.x
@@ -3071,6 +3177,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: ZombieMan (4)
       objectReference: {fileID: 0}
+    - target: {fileID: 2409026244894012855, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2914339342323196913, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_LocalPosition.x
       value: 103.76
@@ -3154,9 +3264,10 @@ GameObject:
   m_Component:
   - component: {fileID: 1386565342}
   - component: {fileID: 1386565343}
-  m_Layer: 0
+  - component: {fileID: 1386565344}
+  m_Layer: 21
   m_Name: Square (3)
-  m_TagString: Untagged
+  m_TagString: Wall
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -3231,6 +3342,52 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!61 &1386565344
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1386565341}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 1, y: 1}
+    newSize: {x: 1, y: 1}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 1, y: 1}
+  m_EdgeRadius: 0
 --- !u!114 &1471274494 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 2980879487927339341, guid: c9dc7a6f69e0cb547b2d1739f5e8b3e8, type: 3}
@@ -3409,6 +3566,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Monster (6)
       objectReference: {fileID: 0}
+    - target: {fileID: 8750504800223695333, guid: 2bf108042e948f347b54af7420d1db71, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -3425,6 +3586,10 @@ PrefabInstance:
     - target: {fileID: 262252446546600470, guid: c9dc7a6f69e0cb547b2d1739f5e8b3e8, type: 3}
       propertyPath: m_Name
       value: Canvas
+      objectReference: {fileID: 0}
+    - target: {fileID: 1430328201150084676, guid: c9dc7a6f69e0cb547b2d1739f5e8b3e8, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2350316474243544876, guid: c9dc7a6f69e0cb547b2d1739f5e8b3e8, type: 3}
       propertyPath: m_Pivot.x
@@ -3505,6 +3670,10 @@ PrefabInstance:
     - target: {fileID: 2350316474243544876, guid: c9dc7a6f69e0cb547b2d1739f5e8b3e8, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3289064565764552917, guid: c9dc7a6f69e0cb547b2d1739f5e8b3e8, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5346901597641232585, guid: c9dc7a6f69e0cb547b2d1739f5e8b3e8, type: 3}
       propertyPath: m_AnchoredPosition.x
@@ -3700,6 +3869,10 @@ PrefabInstance:
     - target: {fileID: 2409026244894012855, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_Name
       value: ZombieMan (9)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2409026244894012855, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2914339342323196913, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_LocalPosition.x
@@ -3940,11 +4113,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3421150053891548221, guid: aebd54b18523e8543914a992e224907a, type: 3}
       propertyPath: m_ConnectedAnchor.x
-      value: 0.16048498
+      value: 0.16048118
       objectReference: {fileID: 0}
     - target: {fileID: 3421150053891548221, guid: aebd54b18523e8543914a992e224907a, type: 3}
       propertyPath: m_ConnectedAnchor.y
-      value: 0.19441205
+      value: 0.19441229
       objectReference: {fileID: 0}
     - target: {fileID: 4171271302078674126, guid: aebd54b18523e8543914a992e224907a, type: 3}
       propertyPath: _speed
@@ -4016,9 +4189,10 @@ GameObject:
   m_Component:
   - component: {fileID: 1876560551}
   - component: {fileID: 1876560552}
-  m_Layer: 0
+  - component: {fileID: 1876560553}
+  m_Layer: 21
   m_Name: Square
-  m_TagString: Untagged
+  m_TagString: Wall
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -4093,6 +4267,52 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!61 &1876560553
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1876560550}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 1, y: 1}
+    newSize: {x: 1, y: 1}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 1, y: 1}
+  m_EdgeRadius: 0
 --- !u!1 &1932241290
 GameObject:
   m_ObjectHideFlags: 0
@@ -4338,6 +4558,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: ZombieWasp (8)
       objectReference: {fileID: 0}
+    - target: {fileID: 7987068908061088968, guid: aebd54b18523e8543914a992e224907a, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -4393,11 +4617,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3421150053891548221, guid: aebd54b18523e8543914a992e224907a, type: 3}
       propertyPath: m_ConnectedAnchor.x
-      value: 0.16048308
+      value: 0.1604926
       objectReference: {fileID: 0}
     - target: {fileID: 3421150053891548221, guid: aebd54b18523e8543914a992e224907a, type: 3}
       propertyPath: m_ConnectedAnchor.y
-      value: 0.19441217
+      value: 0.19441156
       objectReference: {fileID: 0}
     - target: {fileID: 4171271302078674126, guid: aebd54b18523e8543914a992e224907a, type: 3}
       propertyPath: _speed
@@ -4413,19 +4637,19 @@ PrefabInstance:
       objectReference: {fileID: 360887725}
     - target: {fileID: 4263838140376003126, guid: aebd54b18523e8543914a992e224907a, type: 3}
       propertyPath: m_ConnectedAnchor.x
-      value: 0.00683387
+      value: 0.0068414845
       objectReference: {fileID: 0}
     - target: {fileID: 4263838140376003126, guid: aebd54b18523e8543914a992e224907a, type: 3}
       propertyPath: m_ConnectedAnchor.y
-      value: -0.25707665
+      value: -0.25707713
       objectReference: {fileID: 0}
     - target: {fileID: 4633745993506673066, guid: aebd54b18523e8543914a992e224907a, type: 3}
       propertyPath: m_ConnectedAnchor.x
-      value: -0.039016336
+      value: -0.03900682
       objectReference: {fileID: 0}
     - target: {fileID: 4633745993506673066, guid: aebd54b18523e8543914a992e224907a, type: 3}
       propertyPath: m_ConnectedAnchor.y
-      value: 0.26002565
+      value: 0.26002505
       objectReference: {fileID: 0}
     - target: {fileID: 6752462605550324026, guid: aebd54b18523e8543914a992e224907a, type: 3}
       propertyPath: m_ConnectedAnchor.x
@@ -4438,6 +4662,10 @@ PrefabInstance:
     - target: {fileID: 7987068908061088968, guid: aebd54b18523e8543914a992e224907a, type: 3}
       propertyPath: m_Name
       value: ZombieWasp (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7987068908061088968, guid: aebd54b18523e8543914a992e224907a, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -4455,6 +4683,10 @@ PrefabInstance:
     - target: {fileID: 3552764224458367760, guid: c92da80ec162c6c45a83cefe60a1eec7, type: 3}
       propertyPath: m_Name
       value: DamagePopUp
+      objectReference: {fileID: 0}
+    - target: {fileID: 3552764224458367760, guid: c92da80ec162c6c45a83cefe60a1eec7, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3863009296318362266, guid: c92da80ec162c6c45a83cefe60a1eec7, type: 3}
       propertyPath: m_LocalPosition.x
@@ -4558,11 +4790,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3421150053891548221, guid: aebd54b18523e8543914a992e224907a, type: 3}
       propertyPath: m_ConnectedAnchor.x
-      value: 0.16048308
+      value: 0.1604926
       objectReference: {fileID: 0}
     - target: {fileID: 3421150053891548221, guid: aebd54b18523e8543914a992e224907a, type: 3}
       propertyPath: m_ConnectedAnchor.y
-      value: 0.19441217
+      value: 0.19441156
       objectReference: {fileID: 0}
     - target: {fileID: 4171271302078674126, guid: aebd54b18523e8543914a992e224907a, type: 3}
       propertyPath: _speed
@@ -4582,19 +4814,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4263838140376003126, guid: aebd54b18523e8543914a992e224907a, type: 3}
       propertyPath: m_ConnectedAnchor.x
-      value: 0.00683387
+      value: 0.0068414845
       objectReference: {fileID: 0}
     - target: {fileID: 4263838140376003126, guid: aebd54b18523e8543914a992e224907a, type: 3}
       propertyPath: m_ConnectedAnchor.y
-      value: -0.25707665
+      value: -0.25707713
       objectReference: {fileID: 0}
     - target: {fileID: 4633745993506673066, guid: aebd54b18523e8543914a992e224907a, type: 3}
       propertyPath: m_ConnectedAnchor.x
-      value: -0.03901632
+      value: -0.039006807
       objectReference: {fileID: 0}
     - target: {fileID: 4633745993506673066, guid: aebd54b18523e8543914a992e224907a, type: 3}
       propertyPath: m_ConnectedAnchor.y
-      value: 0.2600259
+      value: 0.2600253
       objectReference: {fileID: 0}
     - target: {fileID: 6752462605550324026, guid: aebd54b18523e8543914a992e224907a, type: 3}
       propertyPath: m_ConnectedAnchor.x
@@ -4607,6 +4839,10 @@ PrefabInstance:
     - target: {fileID: 7987068908061088968, guid: aebd54b18523e8543914a992e224907a, type: 3}
       propertyPath: m_Name
       value: ZombieWasp (4)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7987068908061088968, guid: aebd54b18523e8543914a992e224907a, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -4624,6 +4860,10 @@ PrefabInstance:
     - target: {fileID: 230941093491608785, guid: 2bf108042e948f347b54af7420d1db71, type: 3}
       propertyPath: m_ConnectedAnchor.x
       value: -0.05499649
+      objectReference: {fileID: 0}
+    - target: {fileID: 230941093491608785, guid: 2bf108042e948f347b54af7420d1db71, type: 3}
+      propertyPath: m_ConnectedAnchor.y
+      value: -0.645
       objectReference: {fileID: 0}
     - target: {fileID: 452728129624704501, guid: 2bf108042e948f347b54af7420d1db71, type: 3}
       propertyPath: m_LocalPosition.x
@@ -4685,6 +4925,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Monster (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 8750504800223695333, guid: 2bf108042e948f347b54af7420d1db71, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -4701,6 +4945,10 @@ PrefabInstance:
     - target: {fileID: 245904867320205943, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: _speed
       value: 3.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 245904867320205943, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
+      propertyPath: _layer.m_Bits
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 245904867320205943, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: _detectDistance
@@ -4725,6 +4973,10 @@ PrefabInstance:
     - target: {fileID: 2409026244894012855, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_Name
       value: ZombieMan (5)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2409026244894012855, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2914339342323196913, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_LocalPosition.x
@@ -4867,14 +5119,6 @@ PrefabInstance:
       propertyPath: _playerHealth
       value: 
       objectReference: {fileID: 360887725}
-    - target: {fileID: 4263838140376003126, guid: aebd54b18523e8543914a992e224907a, type: 3}
-      propertyPath: m_ConnectedAnchor.x
-      value: 0.00683387
-      objectReference: {fileID: 0}
-    - target: {fileID: 4263838140376003126, guid: aebd54b18523e8543914a992e224907a, type: 3}
-      propertyPath: m_ConnectedAnchor.y
-      value: -0.25707665
-      objectReference: {fileID: 0}
     - target: {fileID: 4633745993506673066, guid: aebd54b18523e8543914a992e224907a, type: 3}
       propertyPath: m_ConnectedAnchor.x
       value: -0.039014436
@@ -4882,14 +5126,6 @@ PrefabInstance:
     - target: {fileID: 4633745993506673066, guid: aebd54b18523e8543914a992e224907a, type: 3}
       propertyPath: m_ConnectedAnchor.y
       value: 0.26002553
-      objectReference: {fileID: 0}
-    - target: {fileID: 6752462605550324026, guid: aebd54b18523e8543914a992e224907a, type: 3}
-      propertyPath: m_ConnectedAnchor.x
-      value: -0.22365591
-      objectReference: {fileID: 0}
-    - target: {fileID: 6752462605550324026, guid: aebd54b18523e8543914a992e224907a, type: 3}
-      propertyPath: m_ConnectedAnchor.y
-      value: 0.008665569
       objectReference: {fileID: 0}
     - target: {fileID: 7987068908061088968, guid: aebd54b18523e8543914a992e224907a, type: 3}
       propertyPath: m_Name
@@ -4908,13 +5144,13 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 245904867320205943, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
-      propertyPath: _speed
-      value: 3.5
+    - target: {fileID: 384744051454409840, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
+      propertyPath: m_ConnectedAnchor.y
+      value: 1.2890002
       objectReference: {fileID: 0}
-    - target: {fileID: 245904867320205943, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
-      propertyPath: _detectDistance
-      value: 15
+    - target: {fileID: 808162688651965544, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
+      propertyPath: m_ConnectedAnchor.y
+      value: 1.6050001
       objectReference: {fileID: 0}
     - target: {fileID: 2409026244894012855, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_Name
@@ -4960,6 +5196,26 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2947877212137619968, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
+      propertyPath: m_ConnectedAnchor.x
+      value: -0.0099983215
+      objectReference: {fileID: 0}
+    - target: {fileID: 4464261429505962063, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
+      propertyPath: m_ConnectedAnchor.x
+      value: -0.031002045
+      objectReference: {fileID: 0}
+    - target: {fileID: 4464261429505962063, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
+      propertyPath: m_ConnectedAnchor.y
+      value: -0.8870001
+      objectReference: {fileID: 0}
+    - target: {fileID: 8182653729403362587, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
+      propertyPath: m_ConnectedAnchor.x
+      value: -0.03899765
+      objectReference: {fileID: 0}
+    - target: {fileID: 8182653729403362587, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
+      propertyPath: m_ConnectedAnchor.y
+      value: 0.059000015
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -4973,6 +5229,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 230941093491608785, guid: 2bf108042e948f347b54af7420d1db71, type: 3}
+      propertyPath: m_ConnectedAnchor.y
+      value: -0.6450001
+      objectReference: {fileID: 0}
     - target: {fileID: 452728129624704501, guid: 2bf108042e948f347b54af7420d1db71, type: 3}
       propertyPath: m_LocalPosition.x
       value: 74.96
@@ -5013,9 +5273,13 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 8702919990544213613, guid: 2bf108042e948f347b54af7420d1db71, type: 3}
-      propertyPath: _attackTime
-      value: 0.25
+    - target: {fileID: 4347862089182331830, guid: 2bf108042e948f347b54af7420d1db71, type: 3}
+      propertyPath: m_ConnectedAnchor.x
+      value: -0.06600189
+      objectReference: {fileID: 0}
+    - target: {fileID: 4347862089182331830, guid: 2bf108042e948f347b54af7420d1db71, type: 3}
+      propertyPath: m_ConnectedAnchor.y
+      value: 0.946
       objectReference: {fileID: 0}
     - target: {fileID: 8750504800223695333, guid: 2bf108042e948f347b54af7420d1db71, type: 3}
       propertyPath: m_Name
@@ -5036,27 +5300,23 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 960156903281359842, guid: 6a9be78797d23694881c80d98c3bd911, type: 3}
       propertyPath: m_ConnectedAnchor.x
-      value: 0.028000323
+      value: 0.027999904
+      objectReference: {fileID: 0}
+    - target: {fileID: 960156903281359842, guid: 6a9be78797d23694881c80d98c3bd911, type: 3}
+      propertyPath: m_ConnectedAnchor.y
+      value: -0.8210003
       objectReference: {fileID: 0}
     - target: {fileID: 2072569694981058611, guid: 6a9be78797d23694881c80d98c3bd911, type: 3}
       propertyPath: _cam
       value: 
       objectReference: {fileID: 882099612}
-    - target: {fileID: 2284683457412985506, guid: 6a9be78797d23694881c80d98c3bd911, type: 3}
-      propertyPath: _weapon
-      value: 
-      objectReference: {fileID: 7348309202987422920}
-    - target: {fileID: 2585008762446997822, guid: 6a9be78797d23694881c80d98c3bd911, type: 3}
-      propertyPath: _weapon
-      value: 
-      objectReference: {fileID: 7348309202987422921}
     - target: {fileID: 3367760915944938644, guid: 6a9be78797d23694881c80d98c3bd911, type: 3}
       propertyPath: m_ConnectedAnchor.x
-      value: 0.01015334
+      value: 0.010152749
       objectReference: {fileID: 0}
     - target: {fileID: 3367760915944938644, guid: 6a9be78797d23694881c80d98c3bd911, type: 3}
       propertyPath: m_ConnectedAnchor.y
-      value: 0.09051491
+      value: 0.09051477
       objectReference: {fileID: 0}
     - target: {fileID: 3424113706114913977, guid: 6a9be78797d23694881c80d98c3bd911, type: 3}
       propertyPath: _rect
@@ -5084,11 +5344,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5033531024859692828, guid: 6a9be78797d23694881c80d98c3bd911, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -1.89
+      value: -1.8899999
       objectReference: {fileID: 0}
     - target: {fileID: 5033531024859692828, guid: 6a9be78797d23694881c80d98c3bd911, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -0.01478636
+      value: -0.014786363
       objectReference: {fileID: 0}
     - target: {fileID: 5033531024859692828, guid: 6a9be78797d23694881c80d98c3bd911, type: 3}
       propertyPath: m_LocalRotation.w
@@ -5096,15 +5356,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5033531024859692828, guid: 6a9be78797d23694881c80d98c3bd911, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: 5033531024859692828, guid: 6a9be78797d23694881c80d98c3bd911, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: 5033531024859692828, guid: 6a9be78797d23694881c80d98c3bd911, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: 5033531024859692828, guid: 6a9be78797d23694881c80d98c3bd911, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -5118,10 +5378,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 5047441416551644153, guid: 6a9be78797d23694881c80d98c3bd911, type: 3}
-      propertyPath: _weapon
-      value: 
-      objectReference: {fileID: 7348309202987422922}
+    - target: {fileID: 6357338275229182901, guid: 6a9be78797d23694881c80d98c3bd911, type: 3}
+      propertyPath: _raycastDistance
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6555146170517665268, guid: 6a9be78797d23694881c80d98c3bd911, type: 3}
+      propertyPath: m_ConnectedAnchor.x
+      value: 0.038000025
+      objectReference: {fileID: 0}
+    - target: {fileID: 7190202052870378639, guid: 6a9be78797d23694881c80d98c3bd911, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.4
+      objectReference: {fileID: 0}
     - target: {fileID: 7276793485432516575, guid: 6a9be78797d23694881c80d98c3bd911, type: 3}
       propertyPath: m_Name
       value: Player2
@@ -5131,54 +5399,22 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 6a9be78797d23694881c80d98c3bd911, type: 3}
---- !u!114 &7348309202987422920 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 9038965672828575062, guid: 6a9be78797d23694881c80d98c3bd911, type: 3}
-  m_PrefabInstance: {fileID: 7348309202987422919}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8d2492a18a232aa4fa5c5a1f5d2ed2d3, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
---- !u!114 &7348309202987422921 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 8610259859322796913, guid: 6a9be78797d23694881c80d98c3bd911, type: 3}
-  m_PrefabInstance: {fileID: 7348309202987422919}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8d2492a18a232aa4fa5c5a1f5d2ed2d3, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
---- !u!114 &7348309202987422922 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 8921621865090426273, guid: 6a9be78797d23694881c80d98c3bd911, type: 3}
-  m_PrefabInstance: {fileID: 7348309202987422919}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8d2492a18a232aa4fa5c5a1f5d2ed2d3, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
   - {fileID: 882099613}
   - {fileID: 1344669468}
-  - {fileID: 6189521515942907724}
+  - {fileID: 223392171}
+  - {fileID: 1708681380}
   - {fileID: 1050807532}
   - {fileID: 1539291588}
-  - {fileID: 1708681380}
   - {fileID: 806627358}
+  - {fileID: 1688564900}
   - {fileID: 7348309202987422919}
+  - {fileID: 6189521515942907724}
   - {fileID: 653458055439910792}
   - {fileID: 1983048520}
-  - {fileID: 223392171}
   - {fileID: 1068262240}
   - {fileID: 753508436}
   - {fileID: 581140678}
@@ -5206,4 +5442,3 @@ SceneRoots:
   - {fileID: 63244704}
   - {fileID: 1961652057}
   - {fileID: 1809787442}
-  - {fileID: 1688564900}

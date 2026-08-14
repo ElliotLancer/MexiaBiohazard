@@ -1,5 +1,4 @@
 using TMPro;
-using Unity.Collections;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -38,9 +37,9 @@ public class Store : MonoBehaviour
 
         _selectedSecondaryWeapon = _defaultSecondaryWeapon;
 
-        _defaultSecondaryWeapon.OnClickSecondary();
+        _defaultSecondaryWeapon.OnClick();
 
-        PlayerData.Ñoins = PlayerPrefs.GetInt("Coins", 0);
+        PlayerData.SetCoins(PlayerPrefs.GetInt("Coins", 0));
 
         string primaryWeaponId = PlayerPrefs.GetString("PrimaryWeapon", "");
 
@@ -103,10 +102,6 @@ public class Store : MonoBehaviour
                 ? "Unequip"
                 : "Equip";
         }
-        Debug.Log(
-            _selectedWeapon.WeaponName +
-            " Owned=" + _selectedWeapon.Owned +
-            " Equipped=" + _selectedWeapon.Equiped);
     }
     public void BuyCurrentWeapon()
     {
@@ -124,7 +119,7 @@ public class Store : MonoBehaviour
         _secondaryPanel.SetActive(false);
         if (_selectedPrimaryWeapon != null)
         {
-            _selectedPrimaryWeapon.OnClickPrimary();
+            _selectedPrimaryWeapon.OnClick();
         }
         else
         {
