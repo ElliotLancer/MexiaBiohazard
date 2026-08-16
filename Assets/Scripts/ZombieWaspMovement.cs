@@ -1,4 +1,3 @@
-using NUnit.Framework.Internal;
 using System.Collections;
 using UnityEngine;
 
@@ -7,7 +6,6 @@ public class ZombieWaspMovement : MonoBehaviour, IEnemyDeathHandler
     [SerializeField] private float _speed = 2;
     [SerializeField] private float _stopDistance = 1f;
     [SerializeField] private float _detectDistance = 10f;
-    [SerializeField] private bool _canMove = true;
 
     [SerializeField] private LayerMask _layer;
     [SerializeField] private float _obstacleCheckDistance = 1f;
@@ -41,7 +39,6 @@ public class ZombieWaspMovement : MonoBehaviour, IEnemyDeathHandler
     }
     private void Update()
     {
-        FlipUtility.FlipYRotation(transform, _targetPoint);
         bool isRight = FlipUtility.IsTurnedRight(transform, _targetPoint);
         if (_canFlip && isRight != _isFacingRight)
         {
@@ -51,11 +48,12 @@ public class ZombieWaspMovement : MonoBehaviour, IEnemyDeathHandler
     }
     private void FixedUpdate()
     {
-        if (_targetPoint == null || !_canMove)
+        if (_targetPoint == null)
         {
             Stop();
             return;
         }
+        FlipUtility.FlipYRotation(transform, _targetPoint);
 
         float distance = Vector2.Distance(transform.position, _targetPoint.position);
 
@@ -72,15 +70,15 @@ public class ZombieWaspMovement : MonoBehaviour, IEnemyDeathHandler
 
             Vector2 raycastDirection = new Vector2(Mathf.Sign(_targetPoint.position.x - transform.position.x), 0f);
             RaycastHit2D hit = Physics2D.Raycast(transform.position, raycastDirection, _obstacleCheckDistance, _layer);
-            if (hit.collider != null)
-            {
-                Stop();
-                _canShoot = false;
-                return;
-            }
 
             _rb.linearVelocity = new Vector2(direction.x * _speed, _rb.linearVelocity.y);
             _canShoot = true;
+
+            if (hit.collider != null)
+            {
+                Stop();
+                return;
+            }
         }
         else
         {
@@ -101,7 +99,9 @@ public class ZombieWaspMovement : MonoBehaviour, IEnemyDeathHandler
     {
         while (true)
         {
-            if (_targetPoint != null && _canMove && _canShoot)
+            yield return new WaitForSeconds(_fireRate);
+
+            if (_targetPoint != null && _canShoot)
             {
                 GameObject projectileObject = Instantiate(_projectilePrefab, _firePoint.position, Quaternion.identity);
 
@@ -113,8 +113,6 @@ public class ZombieWaspMovement : MonoBehaviour, IEnemyDeathHandler
                     projectile.Shoot(dir);
                 }
             }
-
-            yield return new WaitForSeconds(_fireRate);
         }
     }
     public void OnDeath()

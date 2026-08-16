@@ -41,7 +41,6 @@ public class EnemyMovement : MonoBehaviour
     }
     private void Update()
     {
-        //FlipUtility.FlipYRotation(transform, _player);
         bool isFacingRight = FlipUtility.IsTurnedRight(transform, _player);
         if (_canFlip && isFacingRight != _turnedRight)
         {
@@ -51,6 +50,7 @@ public class EnemyMovement : MonoBehaviour
     }
     private void FixedUpdate()
     {
+        FlipUtility.FlipYRotation(transform, _player);
         if (_player == null || !canMove)
         {
             Stop();
