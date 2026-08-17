@@ -35,5 +35,5 @@ I designed and implemented the gameplay systems, player mechanics, weapons, enem
 
 Links
 
-[player the game] https://lancer24.itch.io/mexiabiohazard
+[play the game] https://lancer24.itch.io/mexiabiohazard
 
