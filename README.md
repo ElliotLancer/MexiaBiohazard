@@ -32,3 +32,8 @@ My Role
 Solo developer.
 
 I designed and implemented the gameplay systems, player mechanics, weapons, enemies, UI and game logic.
+
+Links
+
+[player the game] https://lancer24.itch.io/mexiabiohazard
+
