@@ -10,6 +10,7 @@ public class PlayerMelee : MonoBehaviour
     [SerializeField] private Animator _hands;
     [SerializeField] private PlayerInteract _playerInteract;
     [SerializeField] private LayerMask _attackMask;
+    [SerializeField] private Movement _movement;
 
 
     private static int Punch = Animator.StringToHash("PlayerPunch");
@@ -20,13 +21,15 @@ public class PlayerMelee : MonoBehaviour
     private bool _canAttack = true;
     private void Update()
     {
-        if (_canAttack)
+        if (_canAttack && !_movement.IsRunning)
         {
             if (Input.GetMouseButtonDown(0))
             {
                 Attack();
             }
         }
+
+        _hands.SetBool("IsRunning", _movement.IsRunning);
     }
     private void Attack()
     {

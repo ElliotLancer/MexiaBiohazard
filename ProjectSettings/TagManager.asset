@@ -43,8 +43,8 @@ TagManager:
   - EnemyProjectile
   - PlayerBody
   - Wall
-  - 
-  - 
+  - Door
+  - Background
   - 
   - 
   - 
