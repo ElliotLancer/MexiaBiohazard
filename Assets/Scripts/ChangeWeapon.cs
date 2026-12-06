@@ -25,7 +25,7 @@ public class ChangeWeapon : MonoBehaviour
     [SerializeField] private AmmoUI _ammoUI;
     [SerializeField] private Animator _hands;
     [SerializeField] private RectTransform _rect;
-    [SerializeField] private Movement _movement;
+    [SerializeField] private RunController _run;
     [SerializeField] private Aim _aim;
     [SerializeField] private float _handRotationSpeed;
 
@@ -40,11 +40,6 @@ public class ChangeWeapon : MonoBehaviour
     }
     private void UpdatePose()
     {
-        if (_movement.IsRunning)
-        {
-            Vector3 rotateTo = _aim.IsFacingRight ? _weaponArmPointOffset : -_weaponArmPointOffset;
-            _weaponArmPoint.transform.rotation = Quaternion.RotateTowards(_weaponArmPoint.transform.rotation, Quaternion.Euler(rotateTo), 180f * Time.deltaTime);
-        }
         switch (CurrentWeaponType)
         {
             case WeaponType.Pistol:
@@ -107,9 +102,14 @@ public class ChangeWeapon : MonoBehaviour
         _currentGun = _weaponArmPoint.GetComponentInChildren<Gun>();
     }
 
-    public void DisableOrEnableGun()
+    public void RunningState()
     {
+        Vector3 rotateTo = _aim.IsFacingRight ? _weaponArmPointOffset : -_weaponArmPointOffset;
+        _weaponArmPoint.transform.rotation = Quaternion.RotateTowards(_weaponArmPoint.transform.rotation, Quaternion.Euler(rotateTo), 180f * Time.deltaTime);
+
         if (_currentGun != null)
-            _currentGun.enabled = _movement.IsRunning ? false : true;
+        {
+            _currentGun.SetAnimationToIdle();
+        }
     }
 }
