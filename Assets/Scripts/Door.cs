@@ -8,7 +8,6 @@ public class Door : MonoBehaviour
     [SerializeField] private Vector3 _cameraOffset;
     [SerializeField] private CameraFollow _camFollow;
 
-    [SerializeField] private Rigidbody2D _rb;
     private bool _isInZone;
     private void Update() 
     {
