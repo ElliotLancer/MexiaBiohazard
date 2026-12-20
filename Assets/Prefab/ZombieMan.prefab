@@ -180,7 +180,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0}
-  m_ConnectedAnchor: {x: -0.031002045, y: -0.8870001}
+  m_ConnectedAnchor: {x: -0.03099823, y: -0.88699996}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -757,7 +757,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0}
-  m_ConnectedAnchor: {x: -0.03899765, y: 0.059000015}
+  m_ConnectedAnchor: {x: -0.039001465, y: 0.058999896}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -969,7 +969,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0}
-  m_ConnectedAnchor: {x: 0.08300018, y: 1.6050001}
+  m_ConnectedAnchor: {x: 0.08300018, y: 1.605}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -1126,7 +1126,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.042070627, y: 0.32023025}
+  m_Offset: {x: 0.042070627, y: 0.351709}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -1136,7 +1136,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.83818483, y: 4.8907447}
+  m_Size: {x: 0.83818483, y: 4.8277874}
   m_EdgeRadius: 0
 --- !u!50 &1166655998469231533
 Rigidbody2D:
@@ -1857,7 +1857,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0}
-  m_ConnectedAnchor: {x: 0.09600067, y: 1.2890002}
+  m_ConnectedAnchor: {x: 0.09600067, y: 1.289}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -2046,7 +2046,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0}
-  m_ConnectedAnchor: {x: -0.0099983215, y: -1.099}
+  m_ConnectedAnchor: {x: -0.010002136, y: -1.099}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:

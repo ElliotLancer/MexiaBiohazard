@@ -66,17 +66,20 @@ TagManager:
   - name: Ground
     uniqueID: 2748737707
     locked: 0
+  - name: FrontGround
+    uniqueID: 387495277
+    locked: 0
   - name: DeadEnemy
     uniqueID: 3397684199
     locked: 0
   - name: TrashBag
     uniqueID: 3087248407
     locked: 0
-  - name: Player
-    uniqueID: 1627357797
-    locked: 0
   - name: Bullet
     uniqueID: 1236598211
+    locked: 0
+  - name: Player
+    uniqueID: 1627357797
     locked: 0
   - name: Enemy
     uniqueID: 2433625423
