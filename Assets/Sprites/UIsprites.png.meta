@@ -1,0 +1,704 @@
+fileFormatVersion: 2
+guid: bced0d292e5116f46bb9875a64955290
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3324787949048786204
+    second: UIsprites_0
+  - first:
+      213: -7978073103786664960
+    second: UIsprites_1
+  - first:
+      213: -7072910462703174144
+    second: UIsprites_2
+  - first:
+      213: -6789076191303440568
+    second: UIsprites_3
+  - first:
+      213: -630618691961343082
+    second: UIsprites_4
+  - first:
+      213: 2258621784660415143
+    second: UIsprites_5
+  - first:
+      213: 5664002094792084805
+    second: UIsprites_6
+  - first:
+      213: 2623425428558192561
+    second: UIsprites_7
+  - first:
+      213: 620854469072343357
+    second: UIsprites_8
+  - first:
+      213: 2815146158966082509
+    second: UIsprites_9
+  - first:
+      213: 1991977754036454741
+    second: UIsprites_10
+  - first:
+      213: -8296208271765490706
+    second: UIsprites_11
+  - first:
+      213: -4221527844982174385
+    second: UIsprites_12
+  - first:
+      213: 8763700083685080216
+    second: UIsprites_13
+  - first:
+      213: -3645353752685692231
+    second: UIsprites_14
+  - first:
+      213: 6030291627205033853
+    second: UIsprites_15
+  - first:
+      213: 1771420985701525550
+    second: UIsprites_16
+  - first:
+      213: 3944196397843091420
+    second: UIsprites_17
+  - first:
+      213: 540902060348691682
+    second: UIsprites_18
+  - first:
+      213: -5153111520480797032
+    second: UIsprites_19
+  - first:
+      213: 4643405272464965748
+    second: UIsprites_20
+  - first:
+      213: -7169085050837706954
+    second: UIsprites_21
+  - first:
+      213: 7329770390853827903
+    second: UIsprites_22
+  - first:
+      213: -4953863819596420844
+    second: UIsprites_23
+  - first:
+      213: -3164234772982028879
+    second: UIsprites_24
+  - first:
+      213: -8607029707426885837
+    second: UIsprites_25
+  - first:
+      213: -6929709431826117092
+    second: UIsprites_26
+  - first:
+      213: -7388827261150867515
+    second: UIsprites_27
+  - first:
+      213: 7677655681727997640
+    second: UIsprites_28
+  - first:
+      213: -6443899197567651548
+    second: UIsprites_29
+  - first:
+      213: 7387446499068426431
+    second: UIsprites_30
+  - first:
+      213: -4513999238650842964
+    second: UIsprites_31
+  - first:
+      213: 7074397171518491509
+    second: UIsprites_32
+  - first:
+      213: 9051296615291227487
+    second: UIsprites_33
+  - first:
+      213: 7686345162345259744
+    second: UIsprites_34
+  - first:
+      213: -1656074759293071112
+    second: UIsprites_35
+  - first:
+      213: -832898192830683747
+    second: UIsprites_36
+  - first:
+      213: -4630106968406144725
+    second: UIsprites_37
+  - first:
+      213: -5990286714544598040
+    second: UIsprites_38
+  - first:
+      213: 6176346697271441472
+    second: UIsprites_39
+  - first:
+      213: -371227735721588011
+    second: UIsprites_40
+  - first:
+      213: 4244540550297787778
+    second: UIsprites_41
+  - first:
+      213: -5058108213422649250
+    second: UIsprites_42
+  - first:
+      213: 6448945613359410775
+    second: UIsprites_43
+  - first:
+      213: -7524923070960054731
+    second: UIsprites_44
+  - first:
+      213: 4195588578764763352
+    second: UIsprites_45
+  - first:
+      213: -1364968623626830190
+    second: UIsprites_46
+  - first:
+      213: -4237968248093984621
+    second: UIsprites_47
+  - first:
+      213: -6411651066154330843
+    second: UIsprites_48
+  - first:
+      213: -1623784166735766253
+    second: UIsprites_49
+  - first:
+      213: -677111897272480482
+    second: UIsprites_50
+  - first:
+      213: -4722613845461568744
+    second: UIsprites_51
+  - first:
+      213: 4153519575314299857
+    second: UIsprites_52
+  - first:
+      213: 8647642248296646284
+    second: UIsprites_53
+  - first:
+      213: -6707459507894573126
+    second: UIsprites_54
+  - first:
+      213: 772333734805947188
+    second: UIsprites_55
+  - first:
+      213: 997430640093914037
+    second: UIsprites_56
+  - first:
+      213: -5734194826164823789
+    second: UIsprites_57
+  - first:
+      213: -3130567545786541407
+    second: UIsprites_58
+  - first:
+      213: 1586262869126493096
+    second: UIsprites_59
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 150
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: UIsprites_0
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 674
+        width: 1761
+        height: 1289
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1d6d803605042e20800000000000000
+      internalID: 3324787949048786204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIsprites_1
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 540
+        width: 312
+        height: 87
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00c92b028c0384190800000000000000
+      internalID: -7978073103786664960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIsprites_6
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 513
+        width: 113
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54d862365e39a9e40800000000000000
+      internalID: 5664002094792084805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIsprites_10
+      rect:
+        serializedVersion: 2
+        x: 1336
+        y: 511
+        width: 668
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 555c2dd963de4ab10800000000000000
+      internalID: 1991977754036454741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIsprites_23
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 432
+        width: 324
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 419ab4f4a17504bb0800000000000000
+      internalID: -4953863819596420844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIsprites_34
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 234
+        width: 507
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e2a1ae73326baa60800000000000000
+      internalID: 7686345162345259744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIsprites_35
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 241
+        width: 148
+        height: 145
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f098dad7c07409e0800000000000000
+      internalID: -1656074759293071112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIsprites_36
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 314
+        width: 141
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d95234aa183f074f0800000000000000
+      internalID: -832898192830683747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIsprites_38
+      rect:
+        serializedVersion: 2
+        x: 1374
+        y: 354
+        width: 547
+        height: 83
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e3d3d498f93edca0800000000000000
+      internalID: -5990286714544598040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIsprites_42
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 271
+        width: 387
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e50157ff06dfdc9b0800000000000000
+      internalID: -5058108213422649250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIsprites_43
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 209
+        width: 278
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75ee91c0ed14f7950800000000000000
+      internalID: 6448945613359410775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIsprites_46
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 135
+        width: 66
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29e3b2bc448ae0de0800000000000000
+      internalID: -1364968623626830190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIsprites_54
+      rect:
+        serializedVersion: 2
+        x: 1510
+        y: 167
+        width: 397
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab7a0ae7d115ae2a0800000000000000
+      internalID: -6707459507894573126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIsprites_55
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 106
+        width: 104
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 433c8279071e7ba00800000000000000
+      internalID: 772333734805947188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f79dc141780440f409db9156a5d52c36
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      UIsprites_0: 3324787949048786204
+      UIsprites_1: -7978073103786664960
+      UIsprites_10: 1991977754036454741
+      UIsprites_11: -8296208271765490706
+      UIsprites_12: -4221527844982174385
+      UIsprites_13: 8763700083685080216
+      UIsprites_14: -3645353752685692231
+      UIsprites_15: 6030291627205033853
+      UIsprites_16: 1771420985701525550
+      UIsprites_17: 3944196397843091420
+      UIsprites_18: 540902060348691682
+      UIsprites_19: -5153111520480797032
+      UIsprites_2: -7072910462703174144
+      UIsprites_20: 4643405272464965748
+      UIsprites_21: -7169085050837706954
+      UIsprites_22: 7329770390853827903
+      UIsprites_23: -4953863819596420844
+      UIsprites_24: -3164234772982028879
+      UIsprites_25: -8607029707426885837
+      UIsprites_26: -6929709431826117092
+      UIsprites_27: -7388827261150867515
+      UIsprites_28: 7677655681727997640
+      UIsprites_29: -6443899197567651548
+      UIsprites_3: -6789076191303440568
+      UIsprites_30: 7387446499068426431
+      UIsprites_31: -4513999238650842964
+      UIsprites_32: 7074397171518491509
+      UIsprites_33: 9051296615291227487
+      UIsprites_34: 7686345162345259744
+      UIsprites_35: -1656074759293071112
+      UIsprites_36: -832898192830683747
+      UIsprites_37: -4630106968406144725
+      UIsprites_38: -5990286714544598040
+      UIsprites_39: 6176346697271441472
+      UIsprites_4: -630618691961343082
+      UIsprites_40: -371227735721588011
+      UIsprites_41: 4244540550297787778
+      UIsprites_42: -5058108213422649250
+      UIsprites_43: 6448945613359410775
+      UIsprites_44: -7524923070960054731
+      UIsprites_45: 4195588578764763352
+      UIsprites_46: -1364968623626830190
+      UIsprites_47: -4237968248093984621
+      UIsprites_48: -6411651066154330843
+      UIsprites_49: -1623784166735766253
+      UIsprites_5: 2258621784660415143
+      UIsprites_50: -677111897272480482
+      UIsprites_51: -4722613845461568744
+      UIsprites_52: 4153519575314299857
+      UIsprites_53: 8647642248296646284
+      UIsprites_54: -6707459507894573126
+      UIsprites_55: 772333734805947188
+      UIsprites_56: 997430640093914037
+      UIsprites_57: -5734194826164823789
+      UIsprites_58: -3130567545786541407
+      UIsprites_59: 1586262869126493096
+      UIsprites_6: 5664002094792084805
+      UIsprites_7: 2623425428558192561
+      UIsprites_8: 620854469072343357
+      UIsprites_9: 2815146158966082509
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

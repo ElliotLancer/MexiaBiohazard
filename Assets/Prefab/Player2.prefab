@@ -24,7 +24,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &1587076770269372424
 Transform:
   m_ObjectHideFlags: 0
@@ -832,7 +832,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1879902765812869266
 Transform:
   m_ObjectHideFlags: 0
@@ -873,7 +873,7 @@ SpriteRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
-  m_RenderingLayerMask: 1
+  m_RenderingLayerMask: 4294967295
   m_RendererPriority: 0
   m_Materials:
   - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
@@ -895,7 +895,7 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: -44576203
-  m_SortingLayer: 9
+  m_SortingLayer: 10
   m_SortingOrder: 5
   m_Sprite: {fileID: 3672083404045533266, guid: fbe2c961a5d9a0a409b46ff5d75a48fd, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -1352,7 +1352,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0}
-  m_ConnectedAnchor: {x: 0.037999723, y: 1.378}
+  m_ConnectedAnchor: {x: 0.03799996, y: 1.378}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -2233,14 +2233,14 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4448728228558862722}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0.095845714, w: 0.99539626}
+  m_LocalRotation: {x: -0, y: -0, z: 0.47041708, w: 0.88244426}
   m_LocalPosition: {x: 0.15942445, y: 0.23828495, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 3095340987749685777}
   m_Father: {fileID: 4516059337277237572}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 11}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 56.123}
 --- !u!212 &893409102720971327
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -3644,7 +3644,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0}
-  m_ConnectedAnchor: {x: 0.028000323, y: -0.82100016}
+  m_ConnectedAnchor: {x: 0.027999846, y: -0.82100016}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -4208,7 +4208,7 @@ SortingGroup:
   m_GameObject: {fileID: 7276793485432516575}
   m_Enabled: 1
   m_SortingLayerID: 1627357797
-  m_SortingLayer: 6
+  m_SortingLayer: 8
   m_SortingOrder: 2
   m_SortAtRoot: 0
 --- !u!82 &3173702798902638304
@@ -4764,7 +4764,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0}
-  m_ConnectedAnchor: {x: 0.010151435, y: 0.09051484}
+  m_ConnectedAnchor: {x: 0.010152744, y: 0.09051489}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:

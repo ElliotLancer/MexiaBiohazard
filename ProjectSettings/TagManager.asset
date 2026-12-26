@@ -57,6 +57,9 @@ TagManager:
   - name: Default
     uniqueID: 0
     locked: 0
+  - name: StreetBackground
+    uniqueID: 3060094105
+    locked: 0
   - name: BuildingBackground
     uniqueID: 3176237887
     locked: 0
