@@ -4,6 +4,8 @@ using UnityEngine.SceneManagement;
 public class Pause : MonoBehaviour
 {
     [SerializeField] private GameObject _pausePanel;
+    [SerializeField] private Aim _aim;
+
     private void Start()
     {
         _pausePanel.SetActive(false);
@@ -21,6 +23,7 @@ public class Pause : MonoBehaviour
         _pausePanel.SetActive(isActive);
 
         Time.timeScale = isActive ? 0f : 1f;
+        _aim.SetIsGamePaused(isActive);
     }
     public void ToMainMenu()
     {

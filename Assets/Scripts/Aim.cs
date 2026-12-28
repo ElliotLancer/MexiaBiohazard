@@ -17,6 +17,7 @@ public class Aim : MonoBehaviour
     private bool _playerFacingRight;
     private bool _mouseFacingRight;
     private bool _canFlip;
+    private bool _isGameStopped;
     public bool IsFacingRight => _playerFacingRight;
 
     private IEnumerator Start()
@@ -29,6 +30,9 @@ public class Aim : MonoBehaviour
     }
     private void Update()
     {
+        if (_isGameStopped)
+            return;
+
         Vector3 mousePosition = _cam.ScreenToWorldPoint(Input.mousePosition);
         mousePosition.z = 0f;
 
@@ -60,5 +64,9 @@ public class Aim : MonoBehaviour
         headAngle = Mathf.Clamp(headAngle, _minHeadAngle, _maxHeadAngle);
 
         _head.localRotation = Quaternion.Euler(0, 0, headAngle);
+    }
+    public void SetIsGamePaused(bool cond)
+    {
+        _isGameStopped = cond;
     }
 }

@@ -4,10 +4,12 @@ using UnityEngine.SceneManagement;
 public class WinUI : MonoBehaviour
 {
     [SerializeField] private GameObject _winPanel;
+    [SerializeField] private Aim _aim;
 
     public void ShowWinPanel()
     {
         Time.timeScale = 0f;
+        _aim.SetIsGamePaused(true);
         _winPanel.SetActive(true);
     }
 
@@ -30,6 +32,7 @@ public class WinUI : MonoBehaviour
         Cursor.visible = true;
         Cursor.lockState = CursorLockMode.None;
         Time.timeScale = 1f;
+        _aim.SetIsGamePaused(false);
         SceneManager.LoadScene("Menu");
     }
 }
