@@ -26,11 +26,10 @@ public class StaminaUI : MonoBehaviour
             return;
 
         _fill.fillAmount = _run.Stamina / _run.MaxStamina;
-        ChangeBarColor();
     }
-    private void ChangeBarColor()
+    public void LowStaminaBarColor(bool cond)
     {
-        _fill.color = _run.LowStamina ? _lowStaminaColor : _defaultColor;
+        _fill.color = cond ? _lowStaminaColor : _defaultColor;
     }
     private void DeathBar()
     {

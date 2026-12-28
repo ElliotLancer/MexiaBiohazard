@@ -28,7 +28,7 @@ public class Aim : MonoBehaviour
         yield return null;
         _canFlip = true;
     }
-    private void Update()
+    private void LateUpdate()
     {
         if (_isGameStopped)
             return;

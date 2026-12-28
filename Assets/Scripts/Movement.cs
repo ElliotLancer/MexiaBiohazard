@@ -78,6 +78,4 @@ public class Movement : MonoBehaviour
             _collider.offset = _standOffset;
         }
     }
-    
-    
 }

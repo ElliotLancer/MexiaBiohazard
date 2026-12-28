@@ -13,6 +13,7 @@ public class RunController : MonoBehaviour
     [SerializeField] private ChangeWeapon _changeWeapon;
     [SerializeField] private Movement _movement;
     [SerializeField] private PlayerHealth _health;
+    [SerializeField] private StaminaUI _staminaUI;
 
     private bool _isRunning;
     private bool _lowStamina;
@@ -34,9 +35,9 @@ public class RunController : MonoBehaviour
     private IEnumerator StaminaCooldownRoutine()
     {
         _lowStamina = true;
-
+        _staminaUI.LowStaminaBarColor(true);
         yield return new WaitForSeconds(_staminaCooldown);
-
+        _staminaUI.LowStaminaBarColor(false);
         _lowStamina = false;
     }
 
@@ -48,7 +49,11 @@ public class RunController : MonoBehaviour
             _changeWeapon.RunningState();
         }
         if (_changeWeapon.CurrentGun != null)
+        {
             _changeWeapon.CurrentGun.enabled = !IsRunning && _health.IsAlive;
+            if (_isRunning)
+                _changeWeapon.CurrentGun.CancelReload();
+        }
 
         if (_currentStamina < 100 && !IsRunning)
         {

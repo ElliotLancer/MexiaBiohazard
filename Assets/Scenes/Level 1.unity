@@ -2366,6 +2366,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e6fa6aa9e5aefb34096035037bfaf71f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!114 &63733656 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8312955385777269839, guid: c9dc7a6f69e0cb547b2d1739f5e8b3e8, type: 3}
+  m_PrefabInstance: {fileID: 6479927032352368105}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c8c15a41504d4924da5d17f662ce4d51, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &67160811
 GameObject:
   m_ObjectHideFlags: 0
@@ -11449,7 +11460,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2409026244894012855, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2914339342323196913, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_LocalPosition.x
@@ -14316,7 +14327,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2409026244894012855, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2914339342323196913, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_LocalPosition.x
@@ -15646,7 +15657,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8750504800223695333, guid: 2bf108042e948f347b54af7420d1db71, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -19441,7 +19452,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8750504800223695333, guid: 2bf108042e948f347b54af7420d1db71, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -19901,7 +19912,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &580876858
 RectTransform:
   m_ObjectHideFlags: 0
@@ -20038,7 +20049,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2409026244894012855, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2914339342323196913, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_LocalPosition.x
@@ -21278,7 +21289,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2409026244894012855, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2914339342323196913, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_LocalPosition.x
@@ -23518,7 +23529,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2409026244894012855, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2914339342323196913, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_LocalPosition.x
@@ -28289,7 +28300,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: -1118729409
   m_SortingLayer: 2
-  m_SortingOrder: 2
+  m_SortingOrder: 4
   m_Sprite: {fileID: 485323880538152954, guid: 9c03083d90b542f4ba7f256dfcaf874a, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -29581,7 +29592,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2409026244894012855, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2914339342323196913, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_LocalPosition.x
@@ -34756,7 +34767,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2409026244894012855, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2914339342323196913, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_LocalPosition.x
@@ -35775,7 +35786,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8750504800223695333, guid: 2bf108042e948f347b54af7420d1db71, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -36892,7 +36903,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!212 &1030370037
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -37427,7 +37438,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: -1118729409
   m_SortingLayer: 2
-  m_SortingOrder: 3
+  m_SortingOrder: 4
   m_Sprite: {fileID: 6379904053745718233, guid: 9c03083d90b542f4ba7f256dfcaf874a, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -40440,7 +40451,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2409026244894012855, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2914339342323196913, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_LocalPosition.x
@@ -43927,7 +43938,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2409026244894012855, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2914339342323196913, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_LocalPosition.x
@@ -48251,7 +48262,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2409026244894012855, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2914339342323196913, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_LocalPosition.x
@@ -48959,7 +48970,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: -1118729409
   m_SortingLayer: 2
-  m_SortingOrder: 3
+  m_SortingOrder: 4
   m_Sprite: {fileID: -8894378161134838276, guid: 6a95b8448507df54c817d78e2b2562e2, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -49282,7 +49293,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: -1118729409
   m_SortingLayer: 2
-  m_SortingOrder: 3
+  m_SortingOrder: 4
   m_Sprite: {fileID: 6379904053745718233, guid: 9c03083d90b542f4ba7f256dfcaf874a, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -49324,7 +49335,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2409026244894012855, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2914339342323196913, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_LocalPosition.x
@@ -50691,7 +50702,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8750504800223695333, guid: 2bf108042e948f347b54af7420d1db71, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -55996,7 +56007,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2409026244894012855, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2914339342323196913, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_LocalPosition.x
@@ -56309,7 +56320,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: -1118729409
   m_SortingLayer: 2
-  m_SortingOrder: 2
+  m_SortingOrder: 4
   m_Sprite: {fileID: -9217036830307223474, guid: 9c03083d90b542f4ba7f256dfcaf874a, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -58046,7 +58057,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2409026244894012855, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2914339342323196913, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_LocalPosition.x
@@ -59248,7 +59259,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8750504800223695333, guid: 2bf108042e948f347b54af7420d1db71, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -59459,7 +59470,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2409026244894012855, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2914339342323196913, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_LocalPosition.x
@@ -63429,7 +63440,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: -1118729409
   m_SortingLayer: 2
-  m_SortingOrder: 4
+  m_SortingOrder: 5
   m_Sprite: {fileID: -9217036830307223474, guid: 9c03083d90b542f4ba7f256dfcaf874a, type: 3}
   m_Color: {r: 0.89433956, g: 0.89433956, b: 0.89433956, a: 1}
   m_FlipX: 0
@@ -64000,7 +64011,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: -1118729409
   m_SortingLayer: 2
-  m_SortingOrder: 1
+  m_SortingOrder: 4
   m_Sprite: {fileID: -9217036830307223474, guid: 9c03083d90b542f4ba7f256dfcaf874a, type: 3}
   m_Color: {r: 0.89433956, g: 0.89433956, b: 0.89433956, a: 1}
   m_FlipX: 0
@@ -65668,7 +65679,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8750504800223695333, guid: 2bf108042e948f347b54af7420d1db71, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -66271,7 +66282,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8750504800223695333, guid: 2bf108042e948f347b54af7420d1db71, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -70912,7 +70923,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: -1118729409
   m_SortingLayer: 2
-  m_SortingOrder: 2
+  m_SortingOrder: 4
   m_Sprite: {fileID: 485323880538152954, guid: 9c03083d90b542f4ba7f256dfcaf874a, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -73585,7 +73596,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2409026244894012855, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2914339342323196913, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_LocalPosition.x
@@ -74359,7 +74370,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8750504800223695333, guid: 2bf108042e948f347b54af7420d1db71, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9017997426362746222, guid: 2bf108042e948f347b54af7420d1db71, type: 3}
       propertyPath: m_TagString
@@ -74881,7 +74892,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2409026244894012855, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2914339342323196913, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_LocalPosition.x
@@ -76169,7 +76180,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2409026244894012855, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2914339342323196913, guid: 186ecbb32a6529f47bc8ea7bf2fac8ef, type: 3}
       propertyPath: m_LocalPosition.x
@@ -76419,7 +76430,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8750504800223695333, guid: 2bf108042e948f347b54af7420d1db71, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -76439,6 +76450,10 @@ PrefabInstance:
       value: Canvas
       objectReference: {fileID: 0}
     - target: {fileID: 262252446546600470, guid: c9dc7a6f69e0cb547b2d1739f5e8b3e8, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 389493924097620551, guid: c9dc7a6f69e0cb547b2d1739f5e8b3e8, type: 3}
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
@@ -76775,7 +76790,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3367760915944938644, guid: 6a9be78797d23694881c80d98c3bd911, type: 3}
       propertyPath: m_ConnectedAnchor.x
-      value: 0.010152744
+      value: 0.010152863
       objectReference: {fileID: 0}
     - target: {fileID: 3367760915944938644, guid: 6a9be78797d23694881c80d98c3bd911, type: 3}
       propertyPath: m_ConnectedAnchor.y
@@ -76842,6 +76857,10 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5534704836314869721, guid: 6a9be78797d23694881c80d98c3bd911, type: 3}
+      propertyPath: _staminaUI
+      value: 
+      objectReference: {fileID: 63733656}
+    - target: {fileID: 5534704836314869721, guid: 6a9be78797d23694881c80d98c3bd911, type: 3}
       propertyPath: _staminaDecreaseSpeed
       value: 20
       objectReference: {fileID: 0}
@@ -76855,7 +76874,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6555146170517665268, guid: 6a9be78797d23694881c80d98c3bd911, type: 3}
       propertyPath: m_ConnectedAnchor.x
-      value: 0.03799996
+      value: 0.037999723
       objectReference: {fileID: 0}
     - target: {fileID: 7276793485432516575, guid: 6a9be78797d23694881c80d98c3bd911, type: 3}
       propertyPath: m_Name
