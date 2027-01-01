@@ -22,6 +22,7 @@ public class Gun : MonoBehaviour
 
     [SerializeField] private string _shootAnimationName;
     [SerializeField] private string _idleAnimationName;
+    [SerializeField] private string _reloadAnimationName;
 
     [SerializeField] private int _sortingLayerNumber;
     [SerializeField] private SortingGroup _sorting;
@@ -139,7 +140,7 @@ public class Gun : MonoBehaviour
     private IEnumerator ReloadRoutine()
     {
         isReloading = true;
-        _animator.SetTrigger("reload");
+        _animator.Play(_reloadAnimationName);
         _canShoot = false;
         yield return new WaitForSeconds(_reloadTime);
         UpdateAmmo();
@@ -150,7 +151,7 @@ public class Gun : MonoBehaviour
     {
         if (_reloadRoutine != null)
             StopCoroutine(_reloadRoutine);
-        _animator.ResetTrigger("reload");
+        SetAnimationToIdle();
         isReloading = false;
         _canShoot = true;
     }
